@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Agent Deck 教學</title>
+<meta name="description" content="Agent Deck 的完整教學：安裝、第一次開啟、手機與第二台電腦連線，以及常見問題。">
+<link rel="canonical" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/tutorial.html">
+<link rel="alternate" hreflang="en" href="https://guodong1111.github.io/agent-deck-mac/tutorial.html">
+<link rel="alternate" hreflang="zh-TW" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/tutorial.html">
+<link rel="alternate" hreflang="zh-CN" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/tutorial.html">
+<link rel="alternate" hreflang="ja" href="https://guodong1111.github.io/agent-deck-mac/ja/tutorial.html">
+<link rel="alternate" hreflang="ko" href="https://guodong1111.github.io/agent-deck-mac/ko/tutorial.html">
+<link rel="alternate" hreflang="x-default" href="https://guodong1111.github.io/agent-deck-mac/tutorial.html">
+<meta property="og:title" content="Agent Deck 教學">
+<meta property="og:description" content="Agent Deck 的完整教學：安裝、第一次開啟、手機與第二台電腦連線，以及常見問題。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guodong1111.github.io/agent-deck-mac/zh-TW/tutorial.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#showcase">功能介紹</a>
+    <a href="index.html#download">下載</a>
+    <a href="tutorial.html">教學</a>
+    <a href="index.html#privacy">隱私</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>深淺色</button></div>
+  <nav class="langs" aria-label="Language"><a href="../tutorial.html" hreflang="en" lang="en" data-lang="en">English</a><a href="../zh-TW/tutorial.html" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW" class="cur" aria-current="page">繁體中文</a><a href="../zh-CN/tutorial.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a><a href="../ja/tutorial.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/tutorial.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1 style="margin:40px 0 8px;font-size:clamp(28px,4.4vw,42px);letter-spacing:-.02em">教學</h1><p class="sub">從安裝到連上第二台電腦，一頁看完。步驟名稱照 App 畫面上的字寫。</p>
+<div class="toc"><a href="#install">1. 在電腦上安裝與第一次開啟</a><a href="#phone">2. 手機連上主機</a><a href="#second">3. 連第二台電腦或遠端主機</a><a href="#agents">4. 沒有帳號或沒裝助手怎麼辦</a><a href="#faq">5. 常見問題</a></div>
+<section id="install"><h2>1. 在電腦上安裝與第一次開啟</h2><ol class="steps"><li><b>下載並解壓</b>到下載頁取得 Mac 版 zip，解壓後把 Agent Deck 拖進「應用程式」資料夾。</li><li><b>第一次開啟的授權提示</b>官方 Mac 版已經過 Apple 公證，直接雙擊開啟即可；macOS 若詢問是否打開從網路下載的 App，按「打開」。想核對下載檔：在 Releases 頁面查看 SHA-256，在終端機執行 shasum -a 256 加上檔名，兩者相同再安裝。</li><li><b>第一次開啟：按「允許並開始」</b>Mac App 第一次開啟會出現一個畫面，列出系統接下來會問你什麼；按一顆「允許並開始」就把這台 Mac 設成主機（自動選區域網路位址、偵測 Claude Code、Codex、Antigravity 三種助手，不需要重新啟動）。已經有別台主機的話，改用邀請連結連過去（見第 3 部分）。</li><li><b>系統可能詢問的事</b>設定過程中 macOS 可能詢問：本機網路、鑰匙圈（輸入登入密碼後按「永遠允許」）、是否讓 Agent Deck 內建的連線元件接受連入連線（官方版已內建；建議按「允許」，按「拒絕」也能用，只是會改經中繼、較慢）。</li></ol></section><section id="phone"><h2>2. 手機連上主機</h2><ol class="steps"><li><b>安裝手機 App</b>在手機的商店（Google Play 或 App Store）搜尋「Agent Deck」安裝；Android 版即將推出。</li><li><b>在 Mac 產生邀請連結</b>在 Mac 的 Agent Deck 按「邀請裝置」，產生一條邀請連結（15 分鐘有效）。連結也可以用畫面上的 QR 碼帶給手機。</li><li><b>手機貼上連結，Mac 按「允許」</b>把連結傳到手機（或掃 QR），貼到手機 Agent Deck 的「新增主機」。Mac 上會跳出加入要求，兩邊顯示相同的確認碼；核對後在 Mac 按「允許」就連上了。同一個網路時，手機也可以在「新增主機」頁看到「附近的主機」，點一下要求加入，再到 Mac 按「允許」。當面掃 Mac 上的 QR 則是一次性、5 分鐘有效、不用再按允許。</li><li><b>同一個網路，或打開跨網路連線</b>手機與 Mac 在同一個區域網路或 VPN 時直接連上。要在不同網路使用，到 Mac 的設定打開跨網路連線；之後換網路，手機會自己找到主機。</li></ol></section><section id="second"><h2>3. 連第二台電腦或遠端主機</h2><ol class="steps"><li><b>在主機上產生邀請連結</b>在當主機的那台 Mac 的 Agent Deck 按「邀請裝置」，產生邀請連結（15 分鐘有效），傳給另一台電腦。「網路」要選區域網路或 VPN 的位址；只選「只有這台 Mac」時其他裝置連不到。</li><li><b>在另一台電腦貼上，或選「附近的主機」</b>在另一台電腦開啟 Agent Deck，選「連到另一台主機」，貼上邀請連結。連結也可以直接點開（agentdeck://pair 開頭）；內容只是帶進去，要主機那邊按「允許」才會配對。同一個網路時也可以在「附近的主機」按「請求加入」。兩邊會顯示相同的確認碼，核對後在主機按「允許」。</li><li><b>兩台都在側邊欄</b>配對後多台主機同時顯示在側邊欄，新建 session 時選開在哪一台。看到不認得的裝置配對進來，到「裝置與連線」按「撤銷」；也可以撤銷之前分享出去、還沒用掉的邀請連結。</li></ol></section><section id="agents"><h2>4. 沒有帳號或沒裝助手怎麼辦</h2><ol class="steps"><li><b>至少裝一種助手</b>主機那台電腦至少要裝一種助手：Claude Code、Codex、Antigravity 地位相同，裝你要用的那一種就好。一種都沒裝時 App 會提示「還沒有可以用的代理」（App 裡把助手稱為「代理」），一般終端機 session 照常可以用。</li><li><b>登入在主機上完成</b>各助手的登入都在主機上完成。App 的帳號頁可以新增、驗證、排序多個帳號；沒登記帳號時，會用主機上已經登入的那一個。</li><li><b>額度用完時</b>額度用完時，可以用「換帳號接續」換一個帳號接著用。</li></ol></section><section id="faq"><h2>5. 常見問題</h2><ol class="steps"><li><b>連不上主機</b>確認主機那台電腦開著、主機正在運行，手機與主機在同一網路或 VPN。邀請連結只有 15 分鐘、只能用一次，過期就在主機重新按「邀請裝置」；「附近的主機」只在同一個網路看得到；請求送出後要有人在主機按「允許」。主機換過網路或位址後，舊的配對會連不上：在主機重新按「邀請裝置」，再配對一次。</li><li><b>一直在等鑰匙圈授權</b>系統對話框可能被別的視窗蓋住：找到它、輸入登入密碼後按「永遠允許」。找不到就按「重試」；還是不行就重新配對，換一組新的登入憑證。</li><li><b>收不到通知</b>手機通知只在 App 開著時出現；離開 App 後不保持連線，也就不會通知。先在手機 App 的設定打開「通知」（預設關閉），並允許系統的通知權限。Mac：到「系統設定 › 通知」允許 Agent Deck。</li><li><b>「等你回話」的詢問怎麼回</b>助手要權限或要你選擇時，該 session 會用琥珀色標成等你回話。打開它，在對話裡的詢問卡片直接點選項即可；也可以回到終端機，用手機鍵盤上方的快捷鍵（1／2／3）回答權限選項。</li><li><b>Agent Deck 會把我的資料傳給開發者嗎？</b>沒有遙測、錯誤回報、廣告 ID 或分析，也沒有更新檢查（手機 App 由商店更新；Mac 版請到下載頁取得新版）。對話與終端機內容不經過開發者的伺服器。跨網路連線在直連打不通時，預設會經過 n0（iroh 官方）的公共中繼，內容端對端加密、中繼看不到；你可以在設定改成自備中繼，或選「不經中繼」只走直連。你自己的 Claude、Codex、Antigravity 帳號只由你的主機與各家廠商連線，不經過開發者。</li><li><b>手機通知是怎麼運作的？</b>手機通知由 App 在開著時於手機上本機顯示，預設關閉；在手機 App 的設定打開「通知」才會有。離開 App 後不保持連線，也就不會通知。App 不收集任何資料，也沒有任何由開發者營運的伺服器經手你的資料。</li></ol></section>
+<p><a href="index.html">回首頁</a></p>
+</div></main>
+<footer><div class="wrap">Agent Deck · 圖為示意 · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

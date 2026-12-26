@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Agent Deck：一个窗口管好所有 AI 编程助手</title>
+<meta name="description" content="Agent Deck 是 macOS 原生 App：在一个窗口查看所有主机上的 Claude Code、Codex、Antigravity 会话，接入终端，助手等你回复时立即通知。">
+<link rel="canonical" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/">
+<link rel="alternate" hreflang="en" href="https://guodong1111.github.io/agent-deck-mac/">
+<link rel="alternate" hreflang="zh-TW" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/">
+<link rel="alternate" hreflang="ja" href="https://guodong1111.github.io/agent-deck-mac/ja/">
+<link rel="alternate" hreflang="ko" href="https://guodong1111.github.io/agent-deck-mac/ko/">
+<link rel="alternate" hreflang="x-default" href="https://guodong1111.github.io/agent-deck-mac/">
+<meta property="og:title" content="Agent Deck：一个窗口管好所有 AI 编程助手">
+<meta property="og:description" content="Agent Deck 是 macOS 原生 App：在一个窗口查看所有主机上的 Claude Code、Codex、Antigravity 会话，接入终端，助手等你回复时立即通知。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guodong1111.github.io/agent-deck-mac/zh-CN/">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#showcase">功能介绍</a>
+    <a href="index.html#download">下载</a>
+    <a href="tutorial.html">教程</a>
+    <a href="index.html#privacy">隐私</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>深浅色</button></div>
+  <nav class="langs" aria-label="Language"><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a><a href="../zh-TW/index.html" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a><a href="../zh-CN/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" class="cur" aria-current="page">简体中文</a><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../ko/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+</div></header>
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>一个窗口，管好你所有的 <span>AI 编程助手</span></h1>
+    <p class="lead">在 Mac 上查看所有主机的会话、接入终端；助手停下来等你时，菜单栏会显示有几个在等你，手机 App 开着时也会提醒你。支持 Claude Code、Codex、Antigravity，三者同等对待。</p>
+    <div class="cta">
+      <a class="btn primary" href="#download">下载 Mac 版</a>
+      <a class="btn" href="tutorial.html">查看教程</a>
+    </div>
+    <div class="mock reveal" role="img" aria-label="Agent Deck illustration">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:8px">Agent Deck</span></div>
+      <div class="body">
+        <div class="col">
+          <div class="mini">主机</div>
+          <div class="row"><span class="st w"></span>demo-api <span class="tag">等你回复</span></div>
+          <div class="row on"><span class="st"></span>demo-web <span class="tag">运行中</span></div>
+          <div class="row"><span class="st"></span>demo-docs</div>
+          <div class="row"><span class="st i"></span>demo-scratch <span class="tag">空闲</span></div>
+        </div>
+        <div class="col shell">$ agent
+&gt; refactor the demo module
+&#9679; Reading src/demo.txt
+&#9679; Running the sample tests
+&#10003; 12 passed</div>
+        <div class="col">
+          <div class="mini">子代理</div>
+          <div class="row"><span class="st"></span><span>读取文件</span></div>
+          <div class="row"><span class="st"></span><span>运行测试</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">示意图（虚构数据，非真实画面）</p>
+  </div>
+
+  <section id="what">
+    <h2>它是什么</h2><p class="lead2">同时开着好几个 AI 编程助手（Claude Code、Codex、Antigravity）时，很难知道哪些还在运行、哪些已经停下来等你。Agent Deck 把所有电脑上的会话放进同一个窗口，需要你回复时提醒你，在手机上也能查看和回复。</p>
+  </section>
+
+  <section id="showcase">
+    <h2>功能介绍</h2><p class="sub">从最常见的麻烦出发：谁在等我？</p>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">同时开着好几个助手，我分不清谁在运行、谁在等我。</p><h3>看谁在等你：所有电脑上的会话放在同一个窗口，等你回复的用琥珀色标出。</h3><p>等你同意或回答的会话用琥珀色标出，点进去就能在对话里直接点“允许”或“拒绝”。菜单栏面板会列出正在等你的会话。</p></div>
+      <div class="fx-media">
+        <figure class="shot big">
+          <img class="lt" src="../assets/features/zh-CN/window-waiting-light-800.webp" srcset="../assets/features/zh-CN/window-waiting-light-800.webp 800w, ../assets/features/zh-CN/window-waiting-light-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="Agent Deck 主窗口：侧边栏列出多台电脑的会话，等你回复的以琥珀色标示，右侧是待批准的请求" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/window-waiting-dark-800.webp" srcset="../assets/features/zh-CN/window-waiting-dark-800.webp 800w, ../assets/features/zh-CN/window-waiting-dark-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="Agent Deck 主窗口：侧边栏列出多台电脑的会话，等你回复的以琥珀色标示，右侧是待批准的请求" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot small">
+          <img class="lt" src="../assets/features/zh-CN/menubar-panel-light.webp" width="680" height="484" alt="菜单栏面板：列出两个正在等你回复的会话" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/menubar-panel-dark.webp" width="680" height="484" alt="菜单栏面板：列出两个正在等你回复的会话" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">我一离开座位，助手就卡在等我批准。</p><h3>不在座位也能批准：手机 App 开着时，请求会变成一张批准卡片。</h3><p>卡片显示要执行的命令，一键允许或拒绝；选择题直接点选作答。iPhone 版已在 App Store 上架，Android 版即将在 Google Play 推出。</p></div>
+      <div class="fx-media">
+        <figure class="phone"><img src="../assets/features/zh-CN/phone-approve.webp" width="640" height="1280" alt="手机上的批准卡片：显示要执行的命令，下方有允许与拒绝两个按钮" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">离开电脑想看看 AI 跑到哪了，用手机 SSH 打字太痛苦。</p><h3>手机上也有完整的终端</h3><p>手机上就是完整的终端画面：查看输出，用底部快捷键栏发送 Esc、切换模式、上下选择、换行和发送，不用在小键盘上找符号。</p><p class="fxnote">画面为演示数据。</p></div>
+      <div class="fx-media">
+        <figure class="shot phone frame">
+          <img class="lt" src="../assets/features/zh-CN/phone-terminal-light.webp" width="540" height="1080" alt="手机终端画面，底部有快捷键栏" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/phone-terminal-dark.webp" width="540" height="1080" alt="手机终端画面，底部有快捷键栏" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">电脑不止一台，助手也不止一种，我得一个一个切换。</p><h3>多台电脑、多种助手集中管理：在同一个地方新建 Claude、Codex、Antigravity 会话，并查看 Antigravity 与 Claude 账号的额度。</h3><p>侧边栏把每台电脑的会话按项目分组，离线的电脑会标出并自动重试。新建会话时选择电脑、文件夹和助手；额度页显示 Antigravity 与 Claude 账号的用量和重置时间。</p></div>
+      <div class="fx-media trio">
+        <figure class="shot side">
+          <img class="lt" src="../assets/features/zh-CN/sidebar-hosts-agents-light.webp" width="480" height="1216" alt="侧边栏：三台电脑的会话按项目分组，其中一台离线" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/sidebar-hosts-agents-dark.webp" width="480" height="1216" alt="侧边栏：三台电脑的会话按项目分组，其中一台离线" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot ns">
+          <img class="lt" src="../assets/features/zh-CN/new-session-agents-light.webp" width="760" height="1060" alt="新建会话：选择电脑、文件夹，以及 Claude、Codex 或 Antigravity" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/new-session-agents-dark.webp" width="760" height="1060" alt="新建会话：选择电脑、文件夹，以及 Claude、Codex 或 Antigravity" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot acc">
+          <img class="lt" src="../assets/features/zh-CN/accounts-antigravity-light.webp" width="860" height="562" alt="Antigravity 账号：各模型组的每周与五小时用量和重置时间" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/zh-CN/accounts-antigravity-dark.webp" width="860" height="562" alt="Antigravity 账号：各模型组的每周与五小时用量和重置时间" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+    <p class="caption">画面为演示数据。</p>
+  </section>
+
+  <section id="features">
+    <h2>功能亮点</h2><p class="sub">主机是一台一直开着的电脑，会话在上面运行；你可以用任何设备连上去。</p>
+    <div class="grid">
+      <div class="card reveal"><h3>所有会话一目了然</h3><p>多台主机、多个项目集中在侧边栏，等你处理的会话用琥珀色标出。</p></div>
+      <div class="card reveal"><h3>完整终端</h3><p>接入任意会话；关闭 App、断线或更换设备，会话仍在主机上继续运行。</p></div>
+      <div class="card reveal"><h3>手机与电脑通知</h3><p>助手需要权限或等你回答时，Mac 会发系统通知，手机 App 开着时也会提醒；在对话里直接点选即可回复。</p></div>
+      <div class="card reveal"><h3>三种助手同等对待</h3><p>Claude Code、Codex、Antigravity 都能新建会话、管理账号；Antigravity 与 Claude 的账号还能查看额度。用哪种就装哪种。</p></div>
+      <div class="card reveal"><h3>一次配对，安全连接</h3><p>一次性配对码、证书指纹固定、每台设备独立凭证，可随时撤销。</p></div>
+      <div class="card reveal"><h3>五种语言</h3><p>界面支持繁体中文、英文、简体中文、日文和韩文。</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>下载</h2><p class="sub">在这里即可下载安装。Mac 版内置主机功能，一台 Mac 既能当主机，也能当客户端。</p>
+    <div class="dl">
+      <div class="card reveal"><h3>Mac（macOS 14 及以上）</h3><p>下载 zip，解压后拖入“应用程序”。主机程序已内置：首次打开时点“允许并开始”即可。</p>
+        <div class="btns"><a class="btn primary" href="https://github.com/guodong1111/agent-deck-mac/releases/latest">下载 zip</a></div></div>
+    </div>
+    <p class="sub" style="margin-top:14px">官方下载的 Mac App 已内置主机功能，无需另外安装。 iPhone 版已在 <a href="https://apps.apple.com/app/id6849991041">App Store</a> 上架，Android 版即将在 Google Play 推出。</p>
+  </section>
+
+  <section id="install">
+    <h2>三步开始</h2><p class="sub">完整步骤见教程页。</p>
+    <ol class="steps">
+      <li class="reveal">在 Mac 上下载并打开 Agent Deck；首次打开会列出系统接下来要询问的内容，点一下“允许并开始”就能设好主机。</li>
+      <li class="reveal">手机版推出后，在手机的应用商店搜索 Agent Deck 并安装；在 Mac 上点“邀请设备”生成邀请链接（15 分钟内有效），粘贴到手机，核对两边的确认码后在 Mac 上点“允许”。</li>
+      <li class="reveal">开始使用：新建会话，或接入正在运行的助手。</li>
+    </ol>
+    <a class="btn" href="tutorial.html">打开完整教程</a>
+  </section>
+
+  <section id="privacy">
+    <h2>隐私</h2>
+    <p>Agent Deck 没有遥测、错误上报、广告 ID 或分析，也没有任何更新检查（手机 App 通过应用商店更新；Mac 版请到下载页获取新版）。对话与终端内容不经过开发者的服务器。</p><p>跨网络连接时，如果直连不通，加密后的流量默认会经过 n0（iroh 官方）的公共中继；内容为端到端加密，中继无法查看。你可以在设置中改用自备中继，或选择“不经中继”只走直连。</p><p>App 不收集任何数据，也没有任何由开发者运营的服务器经手你的数据；手机通知由 App 在开着时在手机本地显示（默认关闭），离开 App 后不保持连接。</p><p>你自己的 Claude、Codex、Antigravity 账号，只在你自己的主机与各家厂商之间使用，不经过开发者。</p><p class="sub">这个下载页没有追踪，也不加载外部资源。</p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">Agent Deck · 图为示意 · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

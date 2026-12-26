@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Agent Deck：すべての AI コーディングエージェントを 1つのウィンドウで</title>
+<meta name="description" content="Agent Deck は macOS ネイティブアプリです。すべてのホストで動く Claude Code、Codex、Antigravity のセッションを 1つのウィンドウで確認でき、ターミナルにも接続できます。エージェントが返信待ちになると、すぐに通知します。">
+<link rel="canonical" href="https://guodong1111.github.io/agent-deck-mac/ja/">
+<link rel="alternate" hreflang="en" href="https://guodong1111.github.io/agent-deck-mac/">
+<link rel="alternate" hreflang="zh-TW" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/">
+<link rel="alternate" hreflang="ja" href="https://guodong1111.github.io/agent-deck-mac/ja/">
+<link rel="alternate" hreflang="ko" href="https://guodong1111.github.io/agent-deck-mac/ko/">
+<link rel="alternate" hreflang="x-default" href="https://guodong1111.github.io/agent-deck-mac/">
+<meta property="og:title" content="Agent Deck：すべての AI コーディングエージェントを 1つのウィンドウで">
+<meta property="og:description" content="Agent Deck は macOS ネイティブアプリです。すべてのホストで動く Claude Code、Codex、Antigravity のセッションを 1つのウィンドウで確認でき、ターミナルにも接続できます。エージェントが返信待ちになると、すぐに通知します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guodong1111.github.io/agent-deck-mac/ja/">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#showcase">機能紹介</a>
+    <a href="index.html#download">ダウンロード</a>
+    <a href="tutorial.html">チュートリアル</a>
+    <a href="index.html#privacy">プライバシー</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>ライト/ダーク</button></div>
+  <nav class="langs" aria-label="Language"><a href="../index.html" hreflang="en" lang="en" data-lang="en">English</a><a href="../zh-TW/index.html" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a><a href="../zh-CN/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja" class="cur" aria-current="page">日本語</a><a href="../ko/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+</div></header>
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>すべての <span>AI コーディングエージェント</span>を 1つのウィンドウで</h1>
+    <p class="lead">Mac からすべてのホストのセッションを確認し、ターミナルに接続できます。エージェントが手を止めてあなたを待つと、メニューバーに待機中の数が表示され、スマートフォンでもアプリを開いている間は通知されます。Claude Code、Codex、Antigravity のいずれにも同じように対応しています。</p>
+    <div class="cta">
+      <a class="btn primary" href="#download">Mac 版をダウンロード</a>
+      <a class="btn" href="tutorial.html">チュートリアルを見る</a>
+    </div>
+    <div class="mock reveal" role="img" aria-label="Agent Deck illustration">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:8px">Agent Deck</span></div>
+      <div class="body">
+        <div class="col">
+          <div class="mini">ホスト</div>
+          <div class="row"><span class="st w"></span>demo-api <span class="tag">返信待ち</span></div>
+          <div class="row on"><span class="st"></span>demo-web <span class="tag">実行中</span></div>
+          <div class="row"><span class="st"></span>demo-docs</div>
+          <div class="row"><span class="st i"></span>demo-scratch <span class="tag">アイドル</span></div>
+        </div>
+        <div class="col shell">$ agent
+&gt; refactor the demo module
+&#9679; Reading src/demo.txt
+&#9679; Running the sample tests
+&#10003; 12 passed</div>
+        <div class="col">
+          <div class="mini">サブエージェント</div>
+          <div class="row"><span class="st"></span><span>ファイルを読み込み中</span></div>
+          <div class="row"><span class="st"></span><span>テストを実行中</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">架空のデータを使ったイメージです（実際の画面ではありません）</p>
+  </div>
+
+  <section id="what">
+    <h2>Agent Deck とは</h2><p class="lead2">複数の AI コーディングエージェント（Claude Code、Codex、Antigravity）を同時に動かしていると、どれが作業中で、どれがあなたの返事を待っているのか分かりにくくなります。Agent Deck はすべてのコンピュータのセッションを 1つのウィンドウにまとめ、返事が必要になると知らせます。スマートフォンからも確認と返信ができます。</p>
+  </section>
+
+  <section id="showcase">
+    <h2>機能紹介</h2><p class="sub">いちばんよくある悩み、「誰が自分を待っているのか」から始めます。</p>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">エージェントをいくつも開いていると、どれが作業中で、どれが私の返事を待っているのか分かりません。</p><h3>誰が待っているかひと目で：すべてのコンピュータのセッションを 1つのウィンドウに並べ、返信待ちのものを琥珀色で示します。</h3><p>承認や回答を待っているセッションは琥珀色で示され、開けば会話の中でそのまま「許可」か「拒否」を押せます。メニューバーのパネルにも、返信待ちのセッションが一覧表示されます。</p></div>
+      <div class="fx-media">
+        <figure class="shot big">
+          <img class="lt" src="../assets/features/ja/window-waiting-light-800.webp" srcset="../assets/features/ja/window-waiting-light-800.webp 800w, ../assets/features/ja/window-waiting-light-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="Agent Deck のメインウィンドウ：複数のコンピュータのセッションが並ぶサイドバー、琥珀色で示された返信待ちのセッション、右側に承認待ちのリクエスト" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/window-waiting-dark-800.webp" srcset="../assets/features/ja/window-waiting-dark-800.webp 800w, ../assets/features/ja/window-waiting-dark-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="Agent Deck のメインウィンドウ：複数のコンピュータのセッションが並ぶサイドバー、琥珀色で示された返信待ちのセッション、右側に承認待ちのリクエスト" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot small">
+          <img class="lt" src="../assets/features/ja/menubar-panel-light.webp" width="680" height="484" alt="メニューバーのパネル：返信待ちのセッションを 2件表示" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/menubar-panel-dark.webp" width="680" height="484" alt="メニューバーのパネル：返信待ちのセッションを 2件表示" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">席を離れたとたん、エージェントが承認待ちで止まってしまいます。</p><h3>席を離れていても承認：スマートフォンでアプリを開いている間は、リクエストが承認カードとして表示されます。</h3><p>カードには実行しようとしているコマンドが表示され、ワンタップで許可か拒否ができます。選択式の質問もタップで回答できます。iPhone 版は App Store で配信中、Android 版は Google Play で近日公開予定です。</p></div>
+      <div class="fx-media">
+        <figure class="phone"><img src="../assets/features/ja/phone-approve.webp" width="640" height="1280" alt="スマートフォンの承認カード：実行するコマンドと、許可・拒否のボタン" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">席を離れているときに AI がどこまで進んだか見たいのに、スマートフォンから SSH で文字を打つのはつらい。</p><h3>スマートフォンでも本格的なターミナル</h3><p>スマートフォンにもターミナルの画面がそのまま表示されます。出力を確認し、下部のショートカットキー列から Esc、モード切り替え、上下の選択、改行、送信を行えるので、小さなキーボードで記号を探す必要はありません。</p><p class="fxnote">画面はデモデータです。</p></div>
+      <div class="fx-media">
+        <figure class="shot phone frame">
+          <img class="lt" src="../assets/features/ja/phone-terminal-light.webp" width="540" height="1080" alt="下部にショートカットキー列があるスマートフォンのターミナル画面" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/phone-terminal-dark.webp" width="540" height="1080" alt="下部にショートカットキー列があるスマートフォンのターミナル画面" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">コンピュータも 1台ではなく、エージェントも 1種類ではないので、いちいち切り替えるのが大変です。</p><h3>複数のコンピュータとエージェントを 1か所で：同じ画面から Claude、Codex、Antigravity のセッションを開始でき、Antigravity と Claude のアカウントは利用上限も確認できます。</h3><p>サイドバーでは、コンピュータごとのセッションがプロジェクト別にまとめられ、オフラインのコンピュータはその旨が表示されて自動的に再接続を試みます。新しいセッションを作るときは、コンピュータ、フォルダ、エージェントを選びます。アカウント画面では、Antigravity と Claude のアカウントの使用量とリセット時刻を確認できます。</p></div>
+      <div class="fx-media trio">
+        <figure class="shot side">
+          <img class="lt" src="../assets/features/ja/sidebar-hosts-agents-light.webp" width="480" height="1216" alt="サイドバー：3台のコンピュータのセッションをプロジェクト別に表示（1台はオフライン）" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/sidebar-hosts-agents-dark.webp" width="480" height="1216" alt="サイドバー：3台のコンピュータのセッションをプロジェクト別に表示（1台はオフライン）" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot ns">
+          <img class="lt" src="../assets/features/ja/new-session-agents-light.webp" width="760" height="1060" alt="新規セッション：コンピュータとフォルダ、Claude・Codex・Antigravity のいずれかを選択" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/new-session-agents-dark.webp" width="760" height="1060" alt="新規セッション：コンピュータとフォルダ、Claude・Codex・Antigravity のいずれかを選択" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot acc">
+          <img class="lt" src="../assets/features/ja/accounts-antigravity-light.webp" width="860" height="562" alt="Antigravity アカウント：モデルグループごとの週間・5時間の使用量とリセット時刻" loading="lazy" decoding="async">
+          <img class="dk" src="../assets/features/ja/accounts-antigravity-dark.webp" width="860" height="562" alt="Antigravity アカウント：モデルグループごとの週間・5時間の使用量とリセット時刻" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+    <p class="caption">画面はデモデータです。</p>
+  </section>
+
+  <section id="features">
+    <h2>主な機能</h2><p class="sub">ホストは起動したままにしておくコンピュータで、セッションはその上で動きます。どのデバイスからでも接続できます。</p>
+    <div class="grid">
+      <div class="card reveal"><h3>すべてのセッションをひと目で</h3><p>複数のホストとプロジェクトをサイドバーにまとめ、あなたの返信を待っているセッションを琥珀色で示します。</p></div>
+      <div class="card reveal"><h3>本格的なターミナル</h3><p>どのセッションにも接続できます。アプリを閉じても、接続が切れても、デバイスを替えても、セッションはホスト上で動き続けます。</p></div>
+      <div class="card reveal"><h3>スマートフォンと Mac に通知</h3><p>エージェントが権限や回答を求めると、Mac ではシステム通知で、スマートフォンではアプリを開いている間に知らせます。会話の中でそのまま返信できます。</p></div>
+      <div class="card reveal"><h3>3つのエージェントに同等対応</h3><p>Claude Code、Codex、Antigravity のどれでもセッションを作成し、アカウントを管理できます。Antigravity と Claude のアカウントでは利用上限も確認できます。使うものだけインストールすれば十分です。</p></div>
+      <div class="card reveal"><h3>一度のペアリングで安全に</h3><p>ワンタイムのペアリングコード、証明書フィンガープリントのピンニング、デバイスごとに独立した資格情報。いつでも取り消せます。</p></div>
+      <div class="card reveal"><h3>5言語に対応</h3><p>表示言語は繁体字中国語、英語、簡体字中国語、日本語、韓国語に対応しています。</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>ダウンロード</h2><p class="sub">ここからダウンロードしてインストールできます。Mac 版にはホスト機能が含まれており、1台の Mac がホストにもクライアントにもなります。</p>
+    <div class="dl">
+      <div class="card reveal"><h3>Mac（macOS 14以降）</h3><p>zip をダウンロードして展開し、「アプリケーション」フォルダへドラッグします。ホスト機能は内蔵されているので、初回起動時に「許可して開始」を押すだけです。</p>
+        <div class="btns"><a class="btn primary" href="https://github.com/guodong1111/agent-deck-mac/releases/latest">zip をダウンロード</a></div></div>
+    </div>
+    <p class="sub" style="margin-top:14px">公式の Mac 版にはホスト機能が内蔵されているため、別途インストールするものはありません。 iPhone 版は <a href="https://apps.apple.com/app/id6849991041">App Store</a> で配信中、Android 版は Google Play で近日公開予定です。</p>
+  </section>
+
+  <section id="install">
+    <h2>3ステップで始める</h2><p class="sub">詳しい手順はチュートリアルをご覧ください。</p>
+    <ol class="steps">
+      <li class="reveal">Mac で Agent Deck をダウンロードして開きます。初回起動時に、システムから確認される内容が一覧表示されます。「許可して開始」を 1回押すだけでホストの設定が完了します。</li>
+      <li class="reveal">スマートフォン版の公開後、スマートフォンのストアで Agent Deck を検索してインストールします。Mac で「デバイスを招待」を押して招待リンク（15分間有効）を作成し、スマートフォンに貼り付けます。両方の画面の確認コードが一致していることを確かめて、Mac で「許可」を押します。</li>
+      <li class="reveal">使い始める：新しいセッションを作るか、実行中のエージェントに接続します。</li>
+    </ol>
+    <a class="btn" href="tutorial.html">チュートリアルを開く</a>
+  </section>
+
+  <section id="privacy">
+    <h2>プライバシー</h2>
+    <p>Agent Deck にはテレメトリ、エラー報告、広告 ID、アクセス解析のいずれもなく、独自の更新確認も行いません（スマートフォンアプリはストア経由で更新され、Mac 版はダウンロードページから新しいバージョンを入手します）。会話とターミナルの内容が開発者のサーバーを経由することはありません。</p><p>ネットワークをまたぐ接続で直接つながらない場合、既定では暗号化された通信が n0（iroh 公式）の公開リレーを経由します。内容はエンドツーエンドで暗号化されているため、リレー側からは読み取れません。設定でカスタムリレーに切り替えるか、「リレーを使わない」を選んで直接接続のみにすることもできます。</p><p>アプリはデータを一切収集せず、開発者が運営するサーバーがあなたのデータを扱うこともありません。スマートフォンの通知は、アプリを開いている間だけ端末上でローカルに表示されます（既定ではオフ）。アプリを離れると接続は維持されません。</p><p>あなたの Claude、Codex、Antigravity のアカウントは、あなた自身のホストと各提供元との間でのみ使われ、開発者を経由しません。</p><p class="sub">このダウンロードページにはトラッキングがなく、外部リソースも読み込みません。</p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">Agent Deck · 画像はイメージです · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

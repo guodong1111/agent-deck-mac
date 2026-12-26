@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Agent Deck チュートリアル</title>
+<meta name="description" content="Agent Deck の使い方ガイド：インストール、初回起動、スマートフォンや 2台目のコンピュータとの接続、よくある質問をまとめています。">
+<link rel="canonical" href="https://guodong1111.github.io/agent-deck-mac/ja/tutorial.html">
+<link rel="alternate" hreflang="en" href="https://guodong1111.github.io/agent-deck-mac/tutorial.html">
+<link rel="alternate" hreflang="zh-TW" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/tutorial.html">
+<link rel="alternate" hreflang="zh-CN" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/tutorial.html">
+<link rel="alternate" hreflang="ja" href="https://guodong1111.github.io/agent-deck-mac/ja/tutorial.html">
+<link rel="alternate" hreflang="ko" href="https://guodong1111.github.io/agent-deck-mac/ko/tutorial.html">
+<link rel="alternate" hreflang="x-default" href="https://guodong1111.github.io/agent-deck-mac/tutorial.html">
+<meta property="og:title" content="Agent Deck チュートリアル">
+<meta property="og:description" content="Agent Deck の使い方ガイド：インストール、初回起動、スマートフォンや 2台目のコンピュータとの接続、よくある質問をまとめています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guodong1111.github.io/agent-deck-mac/ja/tutorial.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#showcase">機能紹介</a>
+    <a href="index.html#download">ダウンロード</a>
+    <a href="tutorial.html">チュートリアル</a>
+    <a href="index.html#privacy">プライバシー</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>ライト/ダーク</button></div>
+  <nav class="langs" aria-label="Language"><a href="../tutorial.html" hreflang="en" lang="en" data-lang="en">English</a><a href="../zh-TW/tutorial.html" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a><a href="../zh-CN/tutorial.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a><a href="../ja/tutorial.html" hreflang="ja" lang="ja" data-lang="ja" class="cur" aria-current="page">日本語</a><a href="../ko/tutorial.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1 style="margin:40px 0 8px;font-size:clamp(28px,4.4vw,42px);letter-spacing:-.02em">チュートリアル</h1><p class="sub">インストールから 2台目のコンピュータへの接続までを 1ページで説明します。ボタン名はアプリの表示どおりです。</p>
+<div class="toc"><a href="#install">1. コンピュータへのインストールと初回起動</a><a href="#phone">2. スマートフォンをホストに接続</a><a href="#second">3. 2台目のコンピュータやリモートホストに接続</a><a href="#agents">4. アカウントやエージェントがないとき</a><a href="#faq">5. よくある質問</a></div>
+<section id="install"><h2>1. コンピュータへのインストールと初回起動</h2><ol class="steps"><li><b>ダウンロードして展開</b>ダウンロードページから Mac 版の zip を入手し、展開して Agent Deck を「アプリケーション」フォルダへドラッグします。</li><li><b>初回起動時の macOS の確認</b>公式の Mac 版は Apple の公証を受けているので、ダブルクリックするだけで開けます。インターネットからダウンロードしたアプリを開くかどうか macOS に確認されたら「開く」を押してください。ダウンロードしたファイルを検証するには、Releases ページの SHA-256 と、ターミナルで shasum -a 256 に続けてファイル名を指定して実行した結果を比べ、一致していることを確認してからインストールします。</li><li><b>初回起動：「許可して開始」を押す</b>Mac アプリを初めて開くと、これからシステムに確認される内容をまとめた画面が表示されます。「許可して開始」を 1回押すだけで、この Mac がホストとして設定されます（ローカルネットワークのアドレスを自動で選び、Claude Code、Codex、Antigravity を自動で検出します。再起動は不要です）。すでに別のホストがある場合は、招待リンクで接続します（第3部を参照）。</li><li><b>システムから確認されること</b>設定の途中で macOS から、ローカルネットワーク、キーチェーン（ログインパスワードを入力して「常に許可」を押します）、Agent Deck に内蔵された接続コンポーネントが外部からの接続を受け入れてよいか、を確認されることがあります（コンポーネントは公式版に内蔵されています。「許可」をおすすめします。「拒否」でも使えますが、リレー経由になり速度が落ちます）。</li></ol></section><section id="phone"><h2>2. スマートフォンをホストに接続</h2><ol class="steps"><li><b>スマートフォンアプリをインストール</b>スマートフォンのストア（Google Play または App Store）で「Agent Deck」を検索してインストールします。Android 版は近日公開予定です。</li><li><b>Mac で招待リンクを作成</b>Mac の Agent Deck で「デバイスを招待」を押し、招待リンクを作成します（15分間有効）。画面に表示される QR コードでスマートフォンに渡すこともできます。</li><li><b>スマートフォンに貼り付けて、Mac で「許可」</b>リンクをスマートフォンに送り（または QR コードを読み取り）、スマートフォンの Agent Deck の「ホストを追加」に貼り付けます。Mac に参加リクエストが表示され、両方の画面に同じ確認コードが出ます。一致を確かめてから Mac で「許可」を押すと接続されます。同じネットワークにいる場合は、「ホストを追加」画面に「近くのホスト」も表示されるので、タップして参加をリクエストしてから Mac で「許可」を押します。Mac の QR コードをその場で読み取る方法は 1回限り・5分間有効で、追加の確認は不要です。</li><li><b>同じネットワークで使う、またはネットワークをまたぐ接続をオンに</b>スマートフォンと Mac が同じローカルネットワークまたは VPN 上にあれば、そのまま接続されます。別のネットワークから使うには、Mac の設定でネットワークをまたぐ接続をオンにします。以後はネットワークが変わっても、スマートフォンが自動的にホストを見つけます。</li></ol></section><section id="second"><h2>3. 2台目のコンピュータやリモートホストに接続</h2><ol class="steps"><li><b>ホストで招待リンクを作成</b>ホストにする Mac の Agent Deck で「デバイスを招待」を押して招待リンクを作成し（15分間有効）、もう 1台のコンピュータに送ります。「ネットワーク」ではローカルネットワークか VPN のアドレスを選びます（「この Mac のみ」を選ぶと、ほかのデバイスからは接続できません）。</li><li><b>もう 1台で貼り付けるか、「近くのホスト」を選ぶ</b>もう 1台のコンピュータで Agent Deck を開き、「別のホストに接続」を選んで招待リンクを貼り付けます。リンク（agentdeck://pair で始まります）を直接開くこともできます。開いても内容が入力されるだけで、ホスト側で「許可」を押すまでペアリングは行われません。同じネットワークにいる場合は、「近くのホスト」で「参加をリクエスト」を押す方法もあります。両方の画面に同じ確認コードが表示されるので、一致を確かめてからホストで「許可」を押します。</li><li><b>両方がサイドバーに表示される</b>ペアリングが済むと複数のホストがサイドバーに並び、新しいセッションをどのホストで開くかを選べます。見覚えのないデバイスがペアリングされていたら、「デバイスと接続」で「取り消し」を押してください。以前共有して、まだ使われていない招待リンクも取り消せます。</li></ol></section><section id="agents"><h2>4. アカウントやエージェントがないとき</h2><ol class="steps"><li><b>エージェントを 1つ以上インストール</b>ホストのコンピュータには、エージェントが 1つ以上必要です。Claude Code、Codex、Antigravity は同等に扱われるので、使いたいものをインストールしてください。1つも入っていない場合は「使えるエージェントがまだありません」と表示されますが、通常のターミナルセッションは使えます。</li><li><b>ログインはホストで</b>各エージェントへのログインはホスト上で行います。アカウント画面では、複数のアカウントの追加、認証、並べ替えができます。アカウントを登録していない場合は、ホストでログイン済みのアカウントが使われます。</li><li><b>利用上限に達したとき</b>利用上限に達したら、「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。</li></ol></section><section id="faq"><h2>5. よくある質問</h2><ol class="steps"><li><b>ホストに接続できない</b>ホストのコンピュータが起動していてホストとして動作しているか、スマートフォンとホストが同じネットワークまたは VPN 上にあるかを確認してください。招待リンクの有効期間は 15分間で、1回しか使えません。期限が切れたら、ホストでもう一度「デバイスを招待」を押します。「近くのホスト」には同じネットワーク上のホストだけが表示され、リクエストを送ったあとはホスト側で誰かが「許可」を押す必要があります。ホストのネットワークやアドレスが変わると、以前のペアリングでは接続できなくなります。ホストで「デバイスを招待」を押して、もう一度ペアリングしてください。</li><li><b>キーチェーンの許可待ちから進まない</b>システムのダイアログがほかのウィンドウの後ろに隠れている可能性があります。ダイアログを見つけてログインパスワードを入力し、「常に許可」を押してください。見つからない場合は「再試行」を押します。それでも解決しない場合は、ペアリングし直して新しい資格情報を取得してください。</li><li><b>通知が届かない</b>スマートフォンの通知は、アプリを開いている間だけ表示されます。アプリを離れると接続は維持されないため、通知も届きません。まずスマートフォンアプリの設定で「通知」をオンにし（既定ではオフ）、システムの通知を許可してください。Mac：「システム設定 › 通知」で Agent Deck を許可します。</li><li><b>「返信待ち」の質問に答えるには</b>エージェントが権限や選択を求めると、そのセッションが琥珀色の「返信待ち」として表示されます。セッションを開き、会話内の質問カードで選択肢をタップしてください。ターミナルに戻って、スマートフォンのキーボードの上にあるショートカットキー（1／2／3）で権限の選択肢に答えることもできます。</li><li><b>Agent Deck は私のデータを開発者に送信しますか？</b>テレメトリ、エラー報告、広告 ID、アクセス解析のいずれもなく、更新確認も行いません（スマートフォンアプリはストア経由で更新され、Mac 版はダウンロードページから新しいバージョンを入手します）。会話とターミナルの内容が開発者のサーバーを経由することはありません。直接つながらない場合は、既定で n0（iroh 公式）の公開リレーを経由しますが、内容はエンドツーエンドで暗号化されているため、リレー側からは読み取れません。設定でカスタムリレーに切り替えるか、「リレーを使わない」を選んで直接接続のみにすることもできます。あなたの Claude、Codex、Antigravity のアカウントは、ホストと各提供元との間でのみ使われ、開発者を経由しません。</li><li><b>スマートフォンの通知の仕組みは？</b>スマートフォンの通知は、アプリを開いている間だけ端末上でローカルに表示されます。既定ではオフで、スマートフォンアプリの設定で「通知」をオンにすると届くようになります。アプリを離れると接続は維持されないため、その間は通知されません。アプリはデータを一切収集せず、開発者が運営するサーバーがあなたのデータを扱うこともありません。</li></ol></section>
+<p><a href="index.html">ホームに戻る</a></p>
+</div></main>
+<footer><div class="wrap">Agent Deck · 画像はイメージです · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Agent Deck: one window for all your AI coding agents</title>
+<meta name="description" content="Agent Deck is a native macOS app: one window for the Claude Code, Codex and Antigravity sessions on all your hosts, with terminal access and an alert the moment an agent is waiting for you.">
+<link rel="canonical" href="https://guodong1111.github.io/agent-deck-mac/">
+<link rel="alternate" hreflang="en" href="https://guodong1111.github.io/agent-deck-mac/">
+<link rel="alternate" hreflang="zh-TW" href="https://guodong1111.github.io/agent-deck-mac/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://guodong1111.github.io/agent-deck-mac/zh-CN/">
+<link rel="alternate" hreflang="ja" href="https://guodong1111.github.io/agent-deck-mac/ja/">
+<link rel="alternate" hreflang="ko" href="https://guodong1111.github.io/agent-deck-mac/ko/">
+<link rel="alternate" hreflang="x-default" href="https://guodong1111.github.io/agent-deck-mac/">
+<meta property="og:title" content="Agent Deck: one window for all your AI coding agents">
+<meta property="og:description" content="Agent Deck is a native macOS app: one window for the Claude Code, Codex and Antigravity sessions on all your hosts, with terminal access and an alert the moment an agent is waiting for you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guodong1111.github.io/agent-deck-mac/">
+<link rel="stylesheet" href="assets/style.css">
+<script>(function(){var P={"zh-TW":"zh-TW/","zh-CN":"zh-CN/","ja":"ja/","ko":"ko/"},l=null;try{l=localStorage.getItem("ad-lang")}catch(e){}if(!l){var n=(navigator.language||"").toLowerCase();if(/^zh/.test(n)){l=/hans|cn|sg/.test(n)?"zh-CN":"zh-TW"}else if(/^ja/.test(n)){l="ja"}else if(/^ko/.test(n)){l="ko"}}if(l&&P[l]&&location.search.indexOf("nolang")<0){location.replace(P[l]+""+location.hash)}})();</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#showcase">What it does</a>
+    <a href="index.html#download">Download</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="index.html#privacy">Privacy</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>Light/Dark</button></div>
+  <nav class="langs" aria-label="Language"><a href="index.html" hreflang="en" lang="en" data-lang="en" class="cur" aria-current="page">English</a><a href="zh-TW/index.html" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a><a href="zh-CN/index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a><a href="ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="ko/index.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></nav>
+</div></header>
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>One window for all your <span>AI coding agents</span></h1>
+    <p class="lead">See every session on every host from your Mac and attach to the terminal. When an agent stops and waits for you, the menu bar shows how many are waiting, and the phone app alerts you while it is open. Works with Claude Code, Codex and Antigravity, all on equal footing.</p>
+    <div class="cta">
+      <a class="btn primary" href="#download">Download for Mac</a>
+      <a class="btn" href="tutorial.html">Read the tutorial</a>
+    </div>
+    <div class="mock reveal" role="img" aria-label="Agent Deck illustration">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:8px">Agent Deck</span></div>
+      <div class="body">
+        <div class="col">
+          <div class="mini">Hosts</div>
+          <div class="row"><span class="st w"></span>demo-api <span class="tag">Needs you</span></div>
+          <div class="row on"><span class="st"></span>demo-web <span class="tag">Running</span></div>
+          <div class="row"><span class="st"></span>demo-docs</div>
+          <div class="row"><span class="st i"></span>demo-scratch <span class="tag">Idle</span></div>
+        </div>
+        <div class="col shell">$ agent
+&gt; refactor the demo module
+&#9679; Reading src/demo.txt
+&#9679; Running the sample tests
+&#10003; 12 passed</div>
+        <div class="col">
+          <div class="mini">Subagents</div>
+          <div class="row"><span class="st"></span><span>Reading files</span></div>
+          <div class="row"><span class="st"></span><span>Running tests</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">Illustration with made-up data, not a real screen</p>
+  </div>
+
+  <section id="what">
+    <h2>What it is</h2><p class="lead2">When several AI coding agents (Claude Code, Codex, Antigravity) are running, it is hard to tell which ones are working and which have stopped to wait for you. Agent Deck puts the sessions from all your computers in one window, reminds you when one needs a reply, and lets you check and respond from your phone too.</p>
+  </section>
+
+  <section id="showcase">
+    <h2>What it does</h2><p class="sub">Starting from the most common annoyance: who is waiting for me?</p>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">With several agents open, I can't tell which are working and which are waiting for me.</p><h3>See who is waiting: the sessions from all your computers sit in one window, and the ones waiting for you are marked in amber.</h3><p>Sessions that need your approval or an answer are marked in amber; open one and press Allow or Deny right in the conversation. The menu-bar panel lists the sessions that are waiting for you.</p></div>
+      <div class="fx-media">
+        <figure class="shot big">
+          <img class="lt" src="assets/features/en/window-waiting-light-800.webp" srcset="assets/features/en/window-waiting-light-800.webp 800w, assets/features/en/window-waiting-light-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="The Agent Deck main window: a sidebar of sessions from several computers, the ones waiting for you in amber, and a pending approval on the right" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/window-waiting-dark-800.webp" srcset="assets/features/en/window-waiting-dark-800.webp 800w, assets/features/en/window-waiting-dark-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="The Agent Deck main window: a sidebar of sessions from several computers, the ones waiting for you in amber, and a pending approval on the right" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot small">
+          <img class="lt" src="assets/features/en/menubar-panel-light.webp" width="680" height="484" alt="The menu-bar panel listing two sessions that are waiting for you" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/menubar-panel-dark.webp" width="680" height="484" alt="The menu-bar panel listing two sessions that are waiting for you" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">The moment I leave my desk, the agent gets stuck waiting for my approval.</p><h3>Approve away from your desk: while the phone app is open, a request becomes an approval card.</h3><p>The card shows the command that wants to run, with one tap to allow or deny; questions with options can be answered by tapping. The iPhone app is available on the App Store; the Android app is coming soon to Google Play.</p></div>
+      <div class="fx-media">
+        <figure class="phone"><img src="assets/features/en/phone-approve.webp" width="640" height="1280" alt="An approval card on a phone showing the command to run, with Allow and Deny buttons" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">I step away from my desk and want to check how far the AI got, but typing over SSH on a phone is painful.</p><h3>A full terminal on your phone, too</h3><p>Your phone shows the real terminal screen: read the output and use the key row at the bottom to send Esc, switch modes, move up and down, add a line break and submit, with no hunting for symbols on a tiny keyboard.</p><p class="fxnote">Screen shows demo data.</p></div>
+      <div class="fx-media">
+        <figure class="shot phone frame">
+          <img class="lt" src="assets/features/en/phone-terminal-light.webp" width="540" height="1080" alt="Phone terminal screen with a key row at the bottom" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/phone-terminal-dark.webp" width="540" height="1080" alt="Phone terminal screen with a key row at the bottom" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">I have more than one computer and more than one kind of agent, and I switch between them one by one.</p><h3>Several computers and agents in one place: start Claude, Codex or Antigravity sessions from the same app and see the quota of your Antigravity and Claude accounts.</h3><p>The sidebar groups each computer's sessions by project, and an offline computer is marked and retried automatically. When you create a session you pick the computer, the folder and the agent; the accounts page shows usage and reset times for Antigravity and Claude accounts.</p></div>
+      <div class="fx-media trio">
+        <figure class="shot side">
+          <img class="lt" src="assets/features/en/sidebar-hosts-agents-light.webp" width="480" height="1216" alt="The sidebar: sessions of three computers grouped by project, one computer offline" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/sidebar-hosts-agents-dark.webp" width="480" height="1216" alt="The sidebar: sessions of three computers grouped by project, one computer offline" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot ns">
+          <img class="lt" src="assets/features/en/new-session-agents-light.webp" width="760" height="1060" alt="New session: choose a computer, a folder, and Claude, Codex or Antigravity" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/new-session-agents-dark.webp" width="760" height="1060" alt="New session: choose a computer, a folder, and Claude, Codex or Antigravity" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot acc">
+          <img class="lt" src="assets/features/en/accounts-antigravity-light.webp" width="860" height="562" alt="Antigravity account: weekly and 5-hour usage and reset times per model group" loading="lazy" decoding="async">
+          <img class="dk" src="assets/features/en/accounts-antigravity-dark.webp" width="860" height="562" alt="Antigravity account: weekly and 5-hour usage and reset times per model group" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+    <p class="caption">Screens show demo data.</p>
+  </section>
+
+  <section id="features">
+    <h2>Highlights</h2><p class="sub">A host is a computer that stays on and runs your sessions; any device can connect to it.</p>
+    <div class="grid">
+      <div class="card reveal"><h3>Every session at a glance</h3><p>Many hosts and projects in one sidebar, with the sessions waiting for you marked in amber.</p></div>
+      <div class="card reveal"><h3>A real terminal</h3><p>Attach to any session. If you close the app, lose the connection or switch devices, the session keeps running on the host.</p></div>
+      <div class="card reveal"><h3>Phone and desktop alerts</h3><p>When an agent needs permission or an answer, the Mac shows a system notification and the phone app alerts you while it is open; reply right in the conversation.</p></div>
+      <div class="card reveal"><h3>Three agents, equal footing</h3><p>Claude Code, Codex and Antigravity can all start sessions and have their accounts managed; Antigravity and Claude accounts also show their quota. Install whichever you use.</p></div>
+      <div class="card reveal"><h3>Pair once, stay safe</h3><p>One-time pairing code, certificate fingerprint pinning, a separate credential per device that you can revoke.</p></div>
+      <div class="card reveal"><h3>Five languages</h3><p>The interface speaks Traditional Chinese, English, Simplified Chinese, Japanese and Korean.</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>Download</h2><p class="sub">Download and install right here. The Mac app includes the host, so one Mac can be both host and client.</p>
+    <div class="dl">
+      <div class="card reveal"><h3>Mac (macOS 14 or later)</h3><p>Download the zip, unzip, drag to Applications. The host is built in: on first launch just click &quot;Allow and start&quot;.</p>
+        <div class="btns"><a class="btn primary" href="https://github.com/guodong1111/agent-deck-mac/releases/latest">Download zip</a></div></div>
+    </div>
+    <p class="sub" style="margin-top:14px">The Mac download already includes the host feature; nothing else to install. The iPhone app is available on the <a href="https://apps.apple.com/app/id6849991041">App Store</a>; the Android app is coming soon to Google Play.</p>
+  </section>
+
+  <section id="install">
+    <h2>Start in three steps</h2><p class="sub">The tutorial has the full walkthrough.</p>
+    <ol class="steps">
+      <li class="reveal">Download and open Agent Deck on your Mac; the first launch lists what the system will ask, and one click on &quot;Allow and start&quot; sets up the host.</li>
+      <li class="reveal">Once the phone app is out, search for Agent Deck in your phone's store and install it; on the Mac click &quot;Invite a device&quot; to create an invite link (valid for 15 minutes), paste it on the phone, compare the confirmation code on both screens and click &quot;Allow&quot; on the Mac.</li>
+      <li class="reveal">Start working: create a session or attach to a running agent.</li>
+    </ol>
+    <a class="btn" href="tutorial.html">Open the full tutorial</a>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy</h2>
+    <p>Agent Deck has no telemetry, error reporting, advertising ID or analytics, and no update check of its own (the phone app is updated through its store; for the Mac app get the new version from the download page). Conversations and terminal content do not pass through any server run by the developer.</p><p>By default, when a direct connection is not possible, encrypted traffic goes through n0's public relay (the official iroh relay). The content is end-to-end encrypted, so the relay cannot read it. In settings you can use your own relay instead, or choose &quot;no relay&quot; to allow direct connections only.</p><p>The app collects no data, and no server operated by the developer handles your data. Phone notifications are shown locally by the app while it is open (off by default); the app does not stay connected after you leave it.</p><p>Your own Claude, Codex and Antigravity accounts are used only between your own host and each vendor; they do not go through the developer.</p><p class="sub">This download page has no tracking and loads no external resources.</p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">Agent Deck · illustration only · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# Agent Deck for macOS
+
+[English](README.md) · [繁體中文](README.zh-TW.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+一个窗口管好你所有的 AI 编程助手。Agent Deck 让你看到所有电脑上的 Claude Code、Codex、Antigravity 会话，打开实时终端，菜单栏会告诉你有几个在等你。手机版推出后，也能在手机上回答权限请求。
+
+- macOS 14 及以上，Apple Silicon 与 Intel 均可使用。
+- 界面语言：繁体中文、英文、简体中文、日文、韩文。
+- iPhone 版已在 [App Store](https://apps.apple.com/app/id6849991041) 上架，Android 版即将在 Google Play 推出。
+
+## 下载
+
+到下载页获取最新的已公证版本：<https://guodong1111.github.io/agent-deck-mac/>
+（或直接前往 [Releases](https://github.com/guodong1111/agent-deck-mac/releases/latest)）。
+
+## 安装
+
+1. 解压后，把 **Agent Deck** 拖入“应用程序”。
+2. 打开 App。首次启动时点“**允许并开始**”：App 会把这台 Mac 设为主机，并检测你已安装的助手。
+
+## 使用
+
+- **新建会话：** 在侧边栏的电脑旁点“＋”，选择文件夹和助手。
+- **连接其他设备：** 在“邀请设备”中生成邀请链接（或显示二维码），两边确认码一致时，在 Mac 上点“允许”。
+- **另一台电脑：** 在那台电脑上打开 Agent Deck，选择“连接到另一台主机”，粘贴邀请链接或选择“附近的主机”，再到主机上允许。
+
+完整教程：<https://guodong1111.github.io/agent-deck-mac/tutorial.html>
+
+## 隐私
+
+没有分析，没有遥测，也没有由开发者运营的服务器经手你的数据。跨网络连接时如果直连不通，加密后的流量会经过中继；内容为端到端加密，中继无法查看。
+
+## 开发者
+
+App 源代码会随下一版放到这里。许可证：[`LICENSE`](LICENSE)；第三方声明：[`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md)。

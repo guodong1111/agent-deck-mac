@@ -1,0 +1,411 @@
+{
+ "ui": {
+  "zh-Hant": {
+   "title": "教學",
+   "sub": "從安裝到連上第二台電腦，一頁看完。步驟名稱照 App 畫面上的字寫。",
+   "back": "回首頁"
+  },
+  "en": {
+   "title": "Tutorial",
+   "sub": "From installing to connecting a second computer, on one page. Button names match what the app shows.",
+   "back": "Back to home"
+  },
+  "zh-Hans": {
+   "title": "教程",
+   "sub": "从安装到连接第二台电脑，一页看完。步骤中的名称与 App 画面上的文字一致。",
+   "back": "返回首页"
+  },
+  "ja": {
+   "title": "チュートリアル",
+   "sub": "インストールから 2台目のコンピュータへの接続までを 1ページで説明します。ボタン名はアプリの表示どおりです。",
+   "back": "ホームに戻る"
+  },
+  "ko": {
+   "title": "튜토리얼",
+   "sub": "설치부터 두 번째 컴퓨터 연결까지 한 페이지에서 안내합니다. 버튼 이름은 앱 화면에 표시되는 그대로입니다.",
+   "back": "홈으로"
+  }
+ },
+ "sections": [
+  {
+   "id": "install",
+   "title": {
+    "zh-Hant": "在電腦上安裝與第一次開啟",
+    "en": "Install and first launch on a computer",
+    "zh-Hans": "在电脑上安装与首次打开",
+    "ja": "コンピュータへのインストールと初回起動",
+    "ko": "컴퓨터에 설치하고 처음 실행하기"
+   },
+   "steps": [
+    {
+     "t": {
+      "zh-Hant": "下載並解壓",
+      "en": "Download and unzip",
+      "zh-Hans": "下载并解压",
+      "ja": "ダウンロードして展開",
+      "ko": "다운로드하고 압축 풀기"
+     },
+     "d": {
+      "zh-Hant": "到下載頁取得 Mac 版 zip，解壓後把 Agent Deck 拖進「應用程式」資料夾。",
+      "en": "Get the Mac zip from the download page, unzip it and drag Agent Deck into the Applications folder.",
+      "zh-Hans": "到下载页获取 Mac 版 zip，解压后把 Agent Deck 拖入“应用程序”文件夹。",
+      "ja": "ダウンロードページから Mac 版の zip を入手し、展開して Agent Deck を「アプリケーション」フォルダへドラッグします。",
+      "ko": "다운로드 페이지에서 Mac용 zip을 받아 압축을 풀고 Agent Deck을 ‘응용 프로그램’ 폴더로 드래그합니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "第一次開啟的授權提示",
+      "en": "The first-open prompt from macOS",
+      "zh-Hans": "首次打开的授权提示",
+      "ja": "初回起動時の macOS の確認",
+      "ko": "처음 열 때 나타나는 macOS 확인 창"
+     },
+     "d": {
+      "zh-Hant": "官方 Mac 版已經過 Apple 公證，直接雙擊開啟即可；macOS 若詢問是否打開從網路下載的 App，按「打開」。想核對下載檔：在 Releases 頁面查看 SHA-256，在終端機執行 shasum -a 256 加上檔名，兩者相同再安裝。",
+      "en": "The official Mac build is notarized by Apple, so just double-click to open it; if macOS asks whether to open an app downloaded from the internet, click Open. To verify the download, find the SHA-256 on the Releases page, run shasum -a 256 followed by the file name in Terminal, and install only if the two match.",
+      "zh-Hans": "官方 Mac 版已通过 Apple 公证，直接双击打开即可；macOS 若询问是否打开从互联网下载的 App，点“打开”。如需校验下载文件：在 Releases 页面查看 SHA-256，在终端运行 shasum -a 256 加文件名，两者一致再安装。",
+      "ja": "公式の Mac 版は Apple の公証を受けているので、ダブルクリックするだけで開けます。インターネットからダウンロードしたアプリを開くかどうか macOS に確認されたら「開く」を押してください。ダウンロードしたファイルを検証するには、Releases ページの SHA-256 と、ターミナルで shasum -a 256 に続けてファイル名を指定して実行した結果を比べ、一致していることを確認してからインストールします。",
+      "ko": "공식 Mac 버전은 Apple 공증을 받았으므로 더블 클릭하면 바로 열립니다. 인터넷에서 다운로드한 앱을 열 것인지 macOS가 물으면 ‘열기’를 누릅니다. 다운로드한 파일을 검증하려면 Releases 페이지의 SHA-256과, 터미널에서 shasum -a 256 뒤에 파일 이름을 붙여 실행한 결과를 비교해 두 값이 같을 때만 설치합니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "第一次開啟：按「允許並開始」",
+      "en": "First launch: click \"Allow and start\"",
+      "zh-Hans": "首次打开：点“允许并开始”",
+      "ja": "初回起動：「許可して開始」を押す",
+      "ko": "처음 실행: ‘허용하고 시작’ 누르기"
+     },
+     "d": {
+      "zh-Hant": "Mac App 第一次開啟會出現一個畫面，列出系統接下來會問你什麼；按一顆「允許並開始」就把這台 Mac 設成主機（自動選區域網路位址、偵測 Claude Code、Codex、Antigravity 三種助手，不需要重新啟動）。已經有別台主機的話，改用邀請連結連過去（見第 3 部分）。",
+      "en": "On first launch the Mac app shows one screen that lists what the system will ask you next. Click \"Allow and start\" and this Mac is set up as a host (it picks a local-network address and detects Claude Code, Codex and Antigravity by itself; no restart needed). If another computer is already the host, connect to it with an invite link instead (see part 3).",
+      "zh-Hans": "Mac App 首次打开时会出现一个画面，列出系统接下来要询问的内容；点一下“允许并开始”，这台 Mac 就会设为主机（自动选择局域网地址，检测 Claude Code、Codex、Antigravity 三种助手，无需重启）。如果已有其他主机，改用邀请链接连接（见第 3 部分）。",
+      "ja": "Mac アプリを初めて開くと、これからシステムに確認される内容をまとめた画面が表示されます。「許可して開始」を 1回押すだけで、この Mac がホストとして設定されます（ローカルネットワークのアドレスを自動で選び、Claude Code、Codex、Antigravity を自動で検出します。再起動は不要です）。すでに別のホストがある場合は、招待リンクで接続します（第3部を参照）。",
+      "ko": "Mac 앱을 처음 열면 시스템이 앞으로 물어볼 내용을 정리한 화면이 나타납니다. ‘허용하고 시작’을 한 번 누르면 이 Mac이 호스트로 설정됩니다(로컬 네트워크 주소를 자동으로 선택하고 Claude Code, Codex, Antigravity를 자동으로 감지하며, 재시동할 필요가 없습니다). 이미 다른 호스트가 있다면 초대 링크로 연결합니다(3부 참고)."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "系統可能詢問的事",
+      "en": "What the system may ask",
+      "zh-Hans": "系统可能询问的事项",
+      "ja": "システムから確認されること",
+      "ko": "시스템이 물어볼 수 있는 항목"
+     },
+     "d": {
+      "zh-Hant": "設定過程中 macOS 可能詢問：本機網路、鑰匙圈（輸入登入密碼後按「永遠允許」）、是否讓 Agent Deck 內建的連線元件接受連入連線（官方版已內建；建議按「允許」，按「拒絕」也能用，只是會改經中繼、較慢）。",
+      "en": "During setup macOS may ask about local network access, the Keychain (enter your login password and click \"Always Allow\") and whether Agent Deck's built-in connection component may accept incoming connections (the official build includes it; \"Allow\" is recommended, \"Deny\" still works but goes through a relay and is slower).",
+      "zh-Hans": "设置过程中 macOS 可能会询问：本地网络、钥匙串（输入登录密码后点“始终允许”），以及是否允许 Agent Deck 内置的连接组件接受传入连接（官方版已内置；建议点“允许”，点“拒绝”也能用，只是会改走中继、速度较慢）。",
+      "ja": "設定の途中で macOS から、ローカルネットワーク、キーチェーン（ログインパスワードを入力して「常に許可」を押します）、Agent Deck に内蔵された接続コンポーネントが外部からの接続を受け入れてよいか、を確認されることがあります（コンポーネントは公式版に内蔵されています。「許可」をおすすめします。「拒否」でも使えますが、リレー経由になり速度が落ちます）。",
+      "ko": "설정 중에 macOS가 로컬 네트워크, 키체인(로그인 암호를 입력한 뒤 ‘항상 허용’), Agent Deck에 내장된 연결 구성 요소의 수신 연결 허용 여부를 물을 수 있습니다(공식 버전에 내장되어 있습니다. ‘허용’을 권장하며, ‘거부’해도 사용할 수 있지만 릴레이를 거치게 되어 느려집니다)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title": {
+    "zh-Hant": "手機連上主機",
+    "en": "Connect your phone to the host",
+    "zh-Hans": "把手机连到主机",
+    "ja": "スマートフォンをホストに接続",
+    "ko": "휴대폰을 호스트에 연결하기"
+   },
+   "steps": [
+    {
+     "t": {
+      "zh-Hant": "安裝手機 App",
+      "en": "Install the phone app",
+      "zh-Hans": "安装手机 App",
+      "ja": "スマートフォンアプリをインストール",
+      "ko": "휴대폰 앱 설치"
+     },
+     "d": {
+      "zh-Hant": "在手機的商店（Google Play 或 App Store）搜尋「Agent Deck」安裝；Android 版即將推出。",
+      "en": "On your phone, search for \"Agent Deck\" in the store (Google Play or App Store) and install it; the Android version is coming soon.",
+      "zh-Hans": "在手机的应用商店（Google Play 或 App Store）搜索“Agent Deck”并安装；Android 版即将推出。",
+      "ja": "スマートフォンのストア（Google Play または App Store）で「Agent Deck」を検索してインストールします。Android 版は近日公開予定です。",
+      "ko": "휴대폰의 스토어(Google Play 또는 App Store)에서 ‘Agent Deck’을 검색해 설치합니다. Android 버전은 곧 출시됩니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "在 Mac 產生邀請連結",
+      "en": "Create an invite link on the Mac",
+      "zh-Hans": "在 Mac 上生成邀请链接",
+      "ja": "Mac で招待リンクを作成",
+      "ko": "Mac에서 초대 링크 만들기"
+     },
+     "d": {
+      "zh-Hant": "在 Mac 的 Agent Deck 按「邀請裝置」，產生一條邀請連結（15 分鐘有效）。連結也可以用畫面上的 QR 碼帶給手機。",
+      "en": "In Agent Deck on the Mac click \"Invite a device\" to create an invite link (valid for 15 minutes). You can also pass it to the phone with the QR code on screen.",
+      "zh-Hans": "在 Mac 的 Agent Deck 里点“邀请设备”，生成一条邀请链接（15 分钟内有效）。也可以用画面上的二维码把链接传到手机。",
+      "ja": "Mac の Agent Deck で「デバイスを招待」を押し、招待リンクを作成します（15分間有効）。画面に表示される QR コードでスマートフォンに渡すこともできます。",
+      "ko": "Mac의 Agent Deck에서 ‘기기 초대’를 눌러 초대 링크를 만듭니다(15분간 유효). 화면의 QR 코드로 휴대폰에 전달할 수도 있습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "手機貼上連結，Mac 按「允許」",
+      "en": "Paste it on the phone, then click \"Allow\" on the Mac",
+      "zh-Hans": "在手机上粘贴链接，在 Mac 上点“允许”",
+      "ja": "スマートフォンに貼り付けて、Mac で「許可」",
+      "ko": "휴대폰에 붙여 넣고 Mac에서 ‘허용’"
+     },
+     "d": {
+      "zh-Hant": "把連結傳到手機（或掃 QR），貼到手機 Agent Deck 的「新增主機」。Mac 上會跳出加入要求，兩邊顯示相同的確認碼；核對後在 Mac 按「允許」就連上了。同一個網路時，手機也可以在「新增主機」頁看到「附近的主機」，點一下要求加入，再到 Mac 按「允許」。當面掃 Mac 上的 QR 則是一次性、5 分鐘有效、不用再按允許。",
+      "en": "Send the link to the phone (or scan the QR) and paste it into \"Add host\" in Agent Deck on the phone. The Mac shows a join request; both screens show the same confirmation code. Compare them, then click \"Allow\" on the Mac and the phone connects. On the same network the phone can also list \"Hosts nearby\" on the \"Add host\" page: ask to join there, then click \"Allow\" on the Mac. Scanning the QR code on the Mac in person is single-use, valid for 5 minutes and needs no extra confirmation.",
+      "zh-Hans": "把链接发到手机（或扫二维码），粘贴到手机 Agent Deck 的“添加主机”里。Mac 上会弹出加入请求，两边显示相同的确认码；核对后在 Mac 上点“允许”即可连上。在同一网络下，手机也可以在“添加主机”页看到“附近的主机”，点一下请求加入，再到 Mac 上点“允许”。当面扫 Mac 上的二维码则是一次性的，5 分钟内有效，无需再点允许。",
+      "ja": "リンクをスマートフォンに送り（または QR コードを読み取り）、スマートフォンの Agent Deck の「ホストを追加」に貼り付けます。Mac に参加リクエストが表示され、両方の画面に同じ確認コードが出ます。一致を確かめてから Mac で「許可」を押すと接続されます。同じネットワークにいる場合は、「ホストを追加」画面に「近くのホスト」も表示されるので、タップして参加をリクエストしてから Mac で「許可」を押します。Mac の QR コードをその場で読み取る方法は 1回限り・5分間有効で、追加の確認は不要です。",
+      "ko": "링크를 휴대폰으로 보낸 뒤(또는 QR 코드를 스캔해) 휴대폰 Agent Deck의 ‘호스트 추가’에 붙여 넣습니다. Mac에 참여 요청이 나타나고 양쪽 화면에 같은 확인 코드가 표시됩니다. 코드가 같은지 확인한 뒤 Mac에서 ‘허용’을 누르면 연결됩니다. 같은 네트워크에 있다면 ‘호스트 추가’ 화면에 ‘근처 호스트’도 표시되므로, 눌러서 참여를 요청한 뒤 Mac에서 ‘허용’을 누릅니다. Mac의 QR 코드를 그 자리에서 직접 스캔하는 방식은 일회용이며 5분간 유효하고, 추가 확인이 필요 없습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "同一個網路，或打開跨網路連線",
+      "en": "Same network, or turn on cross-network connection",
+      "zh-Hans": "同一网络，或开启跨网络连接",
+      "ja": "同じネットワークで使う、またはネットワークをまたぐ接続をオンに",
+      "ko": "같은 네트워크에서 쓰거나 네트워크 간 연결 켜기"
+     },
+     "d": {
+      "zh-Hant": "手機與 Mac 在同一個區域網路或 VPN 時直接連上。要在不同網路使用，到 Mac 的設定打開跨網路連線；之後換網路，手機會自己找到主機。",
+      "en": "On the same local network or VPN the phone connects directly. To use different networks, turn on cross-network connection in the Mac's settings; after that, the phone finds the host by itself when the network changes.",
+      "zh-Hans": "手机与 Mac 在同一局域网或 VPN 时会直接连上。要在不同网络下使用，到 Mac 的设置里开启跨网络连接；之后即使更换网络，手机也会自动找到主机。",
+      "ja": "スマートフォンと Mac が同じローカルネットワークまたは VPN 上にあれば、そのまま接続されます。別のネットワークから使うには、Mac の設定でネットワークをまたぐ接続をオンにします。以後はネットワークが変わっても、スマートフォンが自動的にホストを見つけます。",
+      "ko": "휴대폰과 Mac이 같은 로컬 네트워크나 VPN에 있으면 바로 연결됩니다. 다른 네트워크에서 사용하려면 Mac 설정에서 네트워크 간 연결을 켭니다. 그 뒤로는 네트워크가 바뀌어도 휴대폰이 자동으로 호스트를 찾습니다."
+     }
+    }
+   ]
+  },
+  {
+   "id": "second",
+   "title": {
+    "zh-Hant": "連第二台電腦或遠端主機",
+    "en": "Connect a second computer or a remote host",
+    "zh-Hans": "连接第二台电脑或远程主机",
+    "ja": "2台目のコンピュータやリモートホストに接続",
+    "ko": "두 번째 컴퓨터나 원격 호스트 연결하기"
+   },
+   "steps": [
+    {
+     "t": {
+      "zh-Hant": "在主機上產生邀請連結",
+      "en": "Create an invite link on the host",
+      "zh-Hans": "在主机上生成邀请链接",
+      "ja": "ホストで招待リンクを作成",
+      "ko": "호스트에서 초대 링크 만들기"
+     },
+     "d": {
+      "zh-Hant": "在當主機的那台 Mac 的 Agent Deck 按「邀請裝置」，產生邀請連結（15 分鐘有效），傳給另一台電腦。「網路」要選區域網路或 VPN 的位址；只選「只有這台 Mac」時其他裝置連不到。",
+      "en": "On the Mac that is the host, click \"Invite a device\" in Agent Deck to create an invite link (valid for 15 minutes) and send it to the other computer. In \"Network\" choose a local network or VPN address; with \"This Mac only\" other devices cannot connect.",
+      "zh-Hans": "在作为主机的那台 Mac 上，点 Agent Deck 的“邀请设备”生成邀请链接（15 分钟内有效），发给另一台电脑。“网络”要选局域网或 VPN 的地址；如果只选“仅这台 Mac”，其他设备将无法连接。",
+      "ja": "ホストにする Mac の Agent Deck で「デバイスを招待」を押して招待リンクを作成し（15分間有効）、もう 1台のコンピュータに送ります。「ネットワーク」ではローカルネットワークか VPN のアドレスを選びます（「この Mac のみ」を選ぶと、ほかのデバイスからは接続できません）。",
+      "ko": "호스트 역할을 하는 Mac의 Agent Deck에서 ‘기기 초대’를 눌러 초대 링크(15분간 유효)를 만들고 다른 컴퓨터로 보냅니다. ‘네트워크’에서는 로컬 네트워크나 VPN 주소를 선택해야 합니다. ‘이 Mac만’을 선택하면 다른 기기가 연결할 수 없습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "在另一台電腦貼上，或選「附近的主機」",
+      "en": "Paste it on the other computer, or pick \"Nearby hosts\"",
+      "zh-Hans": "在另一台电脑上粘贴，或选择“附近的主机”",
+      "ja": "もう 1台で貼り付けるか、「近くのホスト」を選ぶ",
+      "ko": "다른 컴퓨터에서 붙여 넣거나 ‘근처 호스트’ 선택"
+     },
+     "d": {
+      "zh-Hant": "在另一台電腦開啟 Agent Deck，選「連到另一台主機」，貼上邀請連結。連結也可以直接點開（agentdeck://pair 開頭）；內容只是帶進去，要主機那邊按「允許」才會配對。同一個網路時也可以在「附近的主機」按「請求加入」。兩邊會顯示相同的確認碼，核對後在主機按「允許」。",
+      "en": "On the other computer open Agent Deck, choose \"Connect to another host\" and paste the invite link. You can also just open the link (it starts with agentdeck://pair); it only fills in the details, and nothing is paired until \"Allow\" is clicked on the host. On the same network you can instead click \"Ask to join\" under \"Nearby hosts\". Both screens show the same confirmation code; compare them, then click \"Allow\" on the host.",
+      "zh-Hans": "在另一台电脑上打开 Agent Deck，选择“连接到另一台主机”，粘贴邀请链接。也可以直接点开链接（以 agentdeck://pair 开头）；链接只会填入信息，需要在主机上点“允许”才会配对。在同一网络下，也可以在“附近的主机”里点“请求加入”。两边会显示相同的确认码，核对后在主机上点“允许”。",
+      "ja": "もう 1台のコンピュータで Agent Deck を開き、「別のホストに接続」を選んで招待リンクを貼り付けます。リンク（agentdeck://pair で始まります）を直接開くこともできます。開いても内容が入力されるだけで、ホスト側で「許可」を押すまでペアリングは行われません。同じネットワークにいる場合は、「近くのホスト」で「参加をリクエスト」を押す方法もあります。両方の画面に同じ確認コードが表示されるので、一致を確かめてからホストで「許可」を押します。",
+      "ko": "다른 컴퓨터에서 Agent Deck을 열고 ‘다른 호스트에 연결’을 선택한 뒤 초대 링크를 붙여 넣습니다. 링크(agentdeck://pair로 시작)를 바로 열 수도 있습니다. 링크를 열어도 정보만 채워질 뿐, 호스트에서 ‘허용’을 누르기 전에는 페어링되지 않습니다. 같은 네트워크에 있다면 ‘근처 호스트’에서 ‘참여 요청’을 눌러도 됩니다. 양쪽 화면에 같은 확인 코드가 표시되므로, 코드가 같은지 확인한 뒤 호스트에서 ‘허용’을 누릅니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "兩台都在側邊欄",
+      "en": "Both appear in the sidebar",
+      "zh-Hans": "两台都出现在侧边栏",
+      "ja": "両方がサイドバーに表示される",
+      "ko": "두 호스트가 모두 사이드바에 표시됨"
+     },
+     "d": {
+      "zh-Hant": "配對後多台主機同時顯示在側邊欄，新建 session 時選開在哪一台。看到不認得的裝置配對進來，到「裝置與連線」按「撤銷」；也可以撤銷之前分享出去、還沒用掉的邀請連結。",
+      "en": "After pairing, several hosts appear in the sidebar, and you pick which one a new session opens on. If you see a device you don't recognize, click \"Revoke\" under \"Devices & connections\"; you can also revoke invite links you shared earlier that haven't been used.",
+      "zh-Hans": "配对后，多台主机会同时显示在侧边栏，新建会话时可以选择开在哪一台。如果发现有不认识的设备配对进来，到“设备与连接”里点“撤销”；之前分享出去、尚未使用的邀请链接也可以撤销。",
+      "ja": "ペアリングが済むと複数のホストがサイドバーに並び、新しいセッションをどのホストで開くかを選べます。見覚えのないデバイスがペアリングされていたら、「デバイスと接続」で「取り消し」を押してください。以前共有して、まだ使われていない招待リンクも取り消せます。",
+      "ko": "페어링하면 여러 호스트가 사이드바에 함께 표시되며, 새 세션을 어느 호스트에서 열지 선택할 수 있습니다. 모르는 기기가 페어링되어 있으면 ‘기기 및 연결’에서 ‘해제’를 누릅니다. 이전에 공유했지만 아직 사용되지 않은 초대 링크도 해제할 수 있습니다."
+     }
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": {
+    "zh-Hant": "沒有帳號或沒裝助手怎麼辦",
+    "en": "No account, or no agent installed",
+    "zh-Hans": "没有账号或没装助手怎么办",
+    "ja": "アカウントやエージェントがないとき",
+    "ko": "계정이나 에이전트가 없을 때"
+   },
+   "steps": [
+    {
+     "t": {
+      "zh-Hant": "至少裝一種助手",
+      "en": "Install at least one agent",
+      "zh-Hans": "至少安装一种助手",
+      "ja": "エージェントを 1つ以上インストール",
+      "ko": "에이전트를 하나 이상 설치"
+     },
+     "d": {
+      "zh-Hant": "主機那台電腦至少要裝一種助手：Claude Code、Codex、Antigravity 地位相同，裝你要用的那一種就好。一種都沒裝時 App 會提示「還沒有可以用的代理」（App 裡把助手稱為「代理」），一般終端機 session 照常可以用。",
+      "en": "The host computer needs at least one agent: Claude Code, Codex and Antigravity are equal, so install the one you want. With none installed the app says \"No agent is available yet\", and plain terminal sessions still work.",
+      "zh-Hans": "作为主机的电脑至少要安装一种助手：Claude Code、Codex、Antigravity 同等对待，安装你要用的那一种即可。一种都没装时，App 会提示“还没有可以用的代理”（App 里把助手称为“代理”），普通终端会话仍可照常使用。",
+      "ja": "ホストのコンピュータには、エージェントが 1つ以上必要です。Claude Code、Codex、Antigravity は同等に扱われるので、使いたいものをインストールしてください。1つも入っていない場合は「使えるエージェントがまだありません」と表示されますが、通常のターミナルセッションは使えます。",
+      "ko": "호스트 컴퓨터에는 에이전트가 하나 이상 설치되어 있어야 합니다. Claude Code, Codex, Antigravity는 동등하게 취급되므로 사용할 것을 설치하면 됩니다. 하나도 없으면 앱에 ‘아직 사용할 수 있는 에이전트가 없습니다’라는 안내가 표시되며, 일반 터미널 세션은 그대로 사용할 수 있습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "登入在主機上完成",
+      "en": "Sign in on the host",
+      "zh-Hans": "登录在主机上完成",
+      "ja": "ログインはホストで",
+      "ko": "로그인은 호스트에서"
+     },
+     "d": {
+      "zh-Hant": "各助手的登入都在主機上完成。App 的帳號頁可以新增、驗證、排序多個帳號；沒登記帳號時，會用主機上已經登入的那一個。",
+      "en": "Signing in to each agent happens on the host. The accounts page can add, verify and reorder several accounts; with none added, the account already signed in on the host is used.",
+      "zh-Hans": "各助手的登录都在主机上完成。App 的账号页可以添加、验证多个账号并调整顺序；没有登记账号时，会使用主机上已登录的那一个。",
+      "ja": "各エージェントへのログインはホスト上で行います。アカウント画面では、複数のアカウントの追加、認証、並べ替えができます。アカウントを登録していない場合は、ホストでログイン済みのアカウントが使われます。",
+      "ko": "각 에이전트의 로그인은 호스트에서 진행합니다. 계정 화면에서 여러 계정을 추가하고, 인증하고, 순서를 바꿀 수 있습니다. 등록한 계정이 없으면 호스트에 이미 로그인된 계정을 사용합니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "額度用完時",
+      "en": "When a quota runs out",
+      "zh-Hans": "额度用完时",
+      "ja": "利用上限に達したとき",
+      "ko": "사용 한도를 다 썼을 때"
+     },
+     "d": {
+      "zh-Hant": "額度用完時，可以用「換帳號接續」換一個帳號接著用。",
+      "en": "When a quota runs out, use \"Switch account and continue\" to carry on with another account.",
+      "zh-Hans": "额度用完时，可以用“切换账号继续”换一个账号接着用。",
+      "ja": "利用上限に達したら、「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。",
+      "ko": "사용 한도를 다 쓰면 ‘계정 전환 후 계속’으로 다른 계정으로 바꿔 이어갈 수 있습니다."
+     }
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": {
+    "zh-Hant": "常見問題",
+    "en": "Common questions",
+    "zh-Hans": "常见问题",
+    "ja": "よくある質問",
+    "ko": "자주 묻는 질문"
+   },
+   "steps": [
+    {
+     "t": {
+      "zh-Hant": "連不上主機",
+      "en": "Can't reach the host",
+      "zh-Hans": "连不上主机",
+      "ja": "ホストに接続できない",
+      "ko": "호스트에 연결할 수 없음"
+     },
+     "d": {
+      "zh-Hant": "確認主機那台電腦開著、主機正在運行，手機與主機在同一網路或 VPN。邀請連結只有 15 分鐘、只能用一次，過期就在主機重新按「邀請裝置」；「附近的主機」只在同一個網路看得到；請求送出後要有人在主機按「允許」。主機換過網路或位址後，舊的配對會連不上：在主機重新按「邀請裝置」，再配對一次。",
+      "en": "Check that the host computer is on and hosting, and that the phone and host share a network or VPN. An invite link is valid for 15 minutes and works once; when it expires click \"Invite a device\" on the host again. \"Nearby hosts\" only shows hosts on the same network, and after you send a request someone must click \"Allow\" on the host. If the host moved to another network or address, the old pairing can't reach it: click \"Invite a device\" on the host again and pair once more.",
+      "zh-Hans": "确认主机那台电脑开着、主机正在运行，并且手机与主机在同一网络或 VPN 下。邀请链接只有 15 分钟有效期，且只能使用一次，过期后在主机上重新点“邀请设备”；“附近的主机”只在同一网络下可见；发出请求后，需要有人在主机上点“允许”。主机更换网络或地址后，旧的配对会连不上：在主机上重新点“邀请设备”，再配对一次。",
+      "ja": "ホストのコンピュータが起動していてホストとして動作しているか、スマートフォンとホストが同じネットワークまたは VPN 上にあるかを確認してください。招待リンクの有効期間は 15分間で、1回しか使えません。期限が切れたら、ホストでもう一度「デバイスを招待」を押します。「近くのホスト」には同じネットワーク上のホストだけが表示され、リクエストを送ったあとはホスト側で誰かが「許可」を押す必要があります。ホストのネットワークやアドレスが変わると、以前のペアリングでは接続できなくなります。ホストで「デバイスを招待」を押して、もう一度ペアリングしてください。",
+      "ko": "호스트 컴퓨터가 켜져 있고 호스트로 동작 중인지, 휴대폰과 호스트가 같은 네트워크나 VPN에 있는지 확인합니다. 초대 링크는 15분 동안만 유효하고 한 번만 사용할 수 있으므로, 만료되면 호스트에서 ‘기기 초대’를 다시 누릅니다. ‘근처 호스트’에는 같은 네트워크에 있는 호스트만 표시되며, 요청을 보낸 뒤 호스트에서 누군가 ‘허용’을 눌러야 합니다. 호스트의 네트워크나 주소가 바뀌면 이전 페어링으로는 연결되지 않으므로, 호스트에서 ‘기기 초대’를 눌러 다시 페어링합니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "一直在等鑰匙圈授權",
+      "en": "Stuck waiting for Keychain access",
+      "zh-Hans": "一直在等钥匙串授权",
+      "ja": "キーチェーンの許可待ちから進まない",
+      "ko": "키체인 권한 대기 상태에서 넘어가지 않음"
+     },
+     "d": {
+      "zh-Hant": "系統對話框可能被別的視窗蓋住：找到它、輸入登入密碼後按「永遠允許」。找不到就按「重試」；還是不行就重新配對，換一組新的登入憑證。",
+      "en": "The system dialog may be hidden behind another window: find it, enter your login password and click \"Always Allow\". If you can't find it click \"Retry\"; if that fails, pair again to get a new credential.",
+      "zh-Hans": "系统对话框可能被其他窗口挡住了：找到它，输入登录密码后点“始终允许”。找不到就点“重试”；仍然不行就重新配对，换一组新的登录凭证。",
+      "ja": "システムのダイアログがほかのウィンドウの後ろに隠れている可能性があります。ダイアログを見つけてログインパスワードを入力し、「常に許可」を押してください。見つからない場合は「再試行」を押します。それでも解決しない場合は、ペアリングし直して新しい資格情報を取得してください。",
+      "ko": "시스템 대화상자가 다른 창 뒤에 가려져 있을 수 있습니다. 대화상자를 찾아 로그인 암호를 입력하고 ‘항상 허용’을 누릅니다. 찾을 수 없으면 ‘다시 시도’를 누르고, 그래도 안 되면 다시 페어링해 새 자격 증명을 받습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "收不到通知",
+      "en": "Notifications don't arrive",
+      "zh-Hans": "收不到通知",
+      "ja": "通知が届かない",
+      "ko": "알림이 오지 않음"
+     },
+     "d": {
+      "zh-Hant": "手機通知只在 App 開著時出現；離開 App 後不保持連線，也就不會通知。先在手機 App 的設定打開「通知」（預設關閉），並允許系統的通知權限。Mac：到「系統設定 › 通知」允許 Agent Deck。",
+      "en": "Phone notifications appear only while the app is open; it does not stay connected after you leave it, so nothing arrives then. Turn on \"Notifications\" in the phone app's settings (off by default) and allow notifications when the system asks. Mac: allow Agent Deck in System Settings › Notifications.",
+      "zh-Hans": "手机通知只在 App 开着时出现；离开 App 后不保持连接，也就不会有通知。请先在手机 App 的设置中打开“通知”（默认关闭），并授予系统通知权限。Mac：到“系统设置 › 通知”中允许 Agent Deck。",
+      "ja": "スマートフォンの通知は、アプリを開いている間だけ表示されます。アプリを離れると接続は維持されないため、通知も届きません。まずスマートフォンアプリの設定で「通知」をオンにし（既定ではオフ）、システムの通知を許可してください。Mac：「システム設定 › 通知」で Agent Deck を許可します。",
+      "ko": "휴대폰 알림은 앱이 열려 있는 동안에만 표시됩니다. 앱을 벗어나면 연결을 유지하지 않으므로 알림도 오지 않습니다. 먼저 휴대폰 앱의 설정에서 ‘알림’을 켜고(기본값은 꺼짐) 시스템 알림 권한을 허용합니다. Mac: ‘시스템 설정 › 알림’에서 Agent Deck을 허용합니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "「等你回話」的詢問怎麼回",
+      "en": "How to answer a \"waiting for you\" question",
+      "zh-Hans": "“等你回复”的请求怎么回复",
+      "ja": "「返信待ち」の質問に答えるには",
+      "ko": "‘응답 대기’ 질문에 답하는 방법"
+     },
+     "d": {
+      "zh-Hant": "助手要權限或要你選擇時，該 session 會用琥珀色標成等你回話。打開它，在對話裡的詢問卡片直接點選項即可；也可以回到終端機，用手機鍵盤上方的快捷鍵（1／2／3）回答權限選項。",
+      "en": "When an agent needs permission or a choice, that session is marked in amber as waiting for you. Open it and tap an option on the question card in the conversation; or go to the terminal and use the shortcut row above the phone keyboard (1 / 2 / 3) for permission choices.",
+      "zh-Hans": "助手需要权限或需要你做选择时，该会话会用琥珀色标为等你回复。打开它，在对话里的询问卡片上直接点选项即可；也可以回到终端，用手机键盘上方的快捷键（1／2／3）回答权限选项。",
+      "ja": "エージェントが権限や選択を求めると、そのセッションが琥珀色の「返信待ち」として表示されます。セッションを開き、会話内の質問カードで選択肢をタップしてください。ターミナルに戻って、スマートフォンのキーボードの上にあるショートカットキー（1／2／3）で権限の選択肢に答えることもできます。",
+      "ko": "에이전트가 권한이나 선택을 요청하면 해당 세션이 호박색 ‘응답 대기’로 표시됩니다. 세션을 열어 대화의 질문 카드에서 선택지를 누릅니다. 터미널로 돌아가 휴대폰 키보드 위의 단축키(1/2/3)로 권한 선택지에 답할 수도 있습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "Agent Deck 會把我的資料傳給開發者嗎？",
+      "en": "Does Agent Deck send my data to the developer?",
+      "zh-Hans": "Agent Deck 会把我的数据发给开发者吗？",
+      "ja": "Agent Deck は私のデータを開発者に送信しますか？",
+      "ko": "Agent Deck이 내 데이터를 개발자에게 보내나요?"
+     },
+     "d": {
+      "zh-Hant": "沒有遙測、錯誤回報、廣告 ID 或分析，也沒有更新檢查（手機 App 由商店更新；Mac 版請到下載頁取得新版）。對話與終端機內容不經過開發者的伺服器。跨網路連線在直連打不通時，預設會經過 n0（iroh 官方）的公共中繼，內容端對端加密、中繼看不到；你可以在設定改成自備中繼，或選「不經中繼」只走直連。你自己的 Claude、Codex、Antigravity 帳號只由你的主機與各家廠商連線，不經過開發者。",
+      "en": "There is no telemetry, error reporting, advertising ID or analytics, and no update check (the phone app is updated through its store; for the Mac app get the new version from the download page). Conversations and terminal content do not pass through any server run by the developer. When a direct connection is not possible, traffic goes by default through n0's public relay (the official iroh relay); it is end-to-end encrypted, so the relay cannot read it. In settings you can use your own relay or choose \"No relay\" for direct connections only. Your own Claude, Codex and Antigravity accounts are used only between your host and each vendor, not through the developer.",
+      "zh-Hans": "没有遥测、错误上报、广告 ID 或分析，也没有更新检查（手机 App 通过应用商店更新；Mac 版请到下载页获取新版）。对话与终端内容不经过开发者的服务器。跨网络连接时如果直连不通，默认会经过 n0（iroh 官方）的公共中继，内容端到端加密，中继无法查看；你可以在设置中改用自备中继，或选择“不经中继”只走直连。你自己的 Claude、Codex、Antigravity 账号只在你的主机与各家厂商之间使用，不经过开发者。",
+      "ja": "テレメトリ、エラー報告、広告 ID、アクセス解析のいずれもなく、更新確認も行いません（スマートフォンアプリはストア経由で更新され、Mac 版はダウンロードページから新しいバージョンを入手します）。会話とターミナルの内容が開発者のサーバーを経由することはありません。直接つながらない場合は、既定で n0（iroh 公式）の公開リレーを経由しますが、内容はエンドツーエンドで暗号化されているため、リレー側からは読み取れません。設定でカスタムリレーに切り替えるか、「リレーを使わない」を選んで直接接続のみにすることもできます。あなたの Claude、Codex、Antigravity のアカウントは、ホストと各提供元との間でのみ使われ、開発者を経由しません。",
+      "ko": "원격 측정, 오류 보고, 광고 ID, 분석 기능이 없으며 업데이트 확인도 하지 않습니다(휴대폰 앱은 스토어를 통해 업데이트되고, Mac 앱은 다운로드 페이지에서 새 버전을 받습니다). 대화와 터미널 내용은 개발자의 서버를 거치지 않습니다. 직접 연결이 되지 않으면 기본적으로 n0(iroh 공식)의 공용 릴레이를 거치며, 내용은 종단 간 암호화되어 릴레이에서는 볼 수 없습니다. 설정에서 사용자 지정 릴레이로 바꾸거나 ‘릴레이 사용 안 함’을 선택해 직접 연결만 사용할 수도 있습니다. 사용자의 Claude, Codex, Antigravity 계정은 호스트와 각 제공업체 사이에서만 사용되며 개발자를 거치지 않습니다."
+     }
+    },
+    {
+     "t": {
+      "zh-Hant": "手機通知是怎麼運作的？",
+      "en": "How do phone notifications work?",
+      "zh-Hans": "手机通知是怎么工作的？",
+      "ja": "スマートフォンの通知の仕組みは？",
+      "ko": "휴대폰 알림은 어떻게 동작하나요?"
+     },
+     "d": {
+      "zh-Hant": "手機通知由 App 在開著時於手機上本機顯示，預設關閉；在手機 App 的設定打開「通知」才會有。離開 App 後不保持連線，也就不會通知。App 不收集任何資料，也沒有任何由開發者營運的伺服器經手你的資料。",
+      "en": "Phone notifications are shown locally by the app while it is open, and they are off by default; turn on \"Notifications\" in the phone app's settings to get them. The app does not stay connected after you leave it, so no notifications arrive then. The app collects no data, and no server operated by the developer handles your data.",
+      "zh-Hans": "手机通知由 App 在开着时在手机本地显示，默认关闭；在手机 App 的设置中打开“通知”后才会有。离开 App 后不保持连接，也就不会有通知。App 不收集任何数据，也没有任何由开发者运营的服务器经手你的数据。",
+      "ja": "スマートフォンの通知は、アプリを開いている間だけ端末上でローカルに表示されます。既定ではオフで、スマートフォンアプリの設定で「通知」をオンにすると届くようになります。アプリを離れると接続は維持されないため、その間は通知されません。アプリはデータを一切収集せず、開発者が運営するサーバーがあなたのデータを扱うこともありません。",
+      "ko": "휴대폰 알림은 앱이 열려 있는 동안에만 휴대폰에서 로컬로 표시되며 기본적으로 꺼져 있습니다. 휴대폰 앱의 설정에서 ‘알림’을 켜야 받을 수 있습니다. 앱을 벗어나면 연결을 유지하지 않으므로 그동안에는 알림이 오지 않습니다. 앱은 어떤 데이터도 수집하지 않으며, 개발자가 운영하는 서버가 사용자의 데이터를 처리하는 일도 없습니다."
+     }
+    }
+   ]
+  }
+ ]
+}

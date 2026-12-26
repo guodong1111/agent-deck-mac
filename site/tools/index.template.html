@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="@@LANG@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>@@TITLE@@</title>
+<meta name="description" content="@@DESC@@">
+<link rel="canonical" href="@@CANON@@">
+@@ALTERNATES@@
+<meta property="og:title" content="@@TITLE@@">
+<meta property="og:description" content="@@DESC@@">
+<meta property="og:type" content="website">
+<meta property="og:url" content="@@CANON@@">
+<link rel="stylesheet" href="@@ROOT@@assets/style.css">
+@@REDIRECT@@</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo"></span>Agent Deck</a>
+  <nav class="links" aria-label="Main">
+    <a href="@@HOME_FEATURES@@">@@fx.title@@</a>
+    <a href="@@HOME_DOWNLOAD@@">@@nav.download@@</a>
+    <a href="tutorial.html">@@nav.tutorial@@</a>
+    <a href="@@HOME_PRIVACY@@">@@nav.privacy@@</a>
+  </nav>
+  <div class="ctl"><button class="btn-s" id="theme" type="button" hidden>@@theme@@</button></div>
+  <nav class="langs" aria-label="Language">@@LANGNAV@@</nav>
+</div></header>
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>@@hero.h1@@</h1>
+    <p class="lead">@@hero.lead@@</p>
+    <div class="cta">
+      <a class="btn primary" href="#download">@@cta.download@@</a>
+      <a class="btn" href="tutorial.html">@@cta.tutorial@@</a>
+    </div>
+    <div class="mock reveal" role="img" aria-label="Agent Deck illustration">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:8px">Agent Deck</span></div>
+      <div class="body">
+        <div class="col">
+          <div class="mini">@@mock.hosts@@</div>
+          <div class="row"><span class="st w"></span>demo-api <span class="tag">@@mock.waiting@@</span></div>
+          <div class="row on"><span class="st"></span>demo-web <span class="tag">@@mock.running@@</span></div>
+          <div class="row"><span class="st"></span>demo-docs</div>
+          <div class="row"><span class="st i"></span>demo-scratch <span class="tag">@@mock.idle@@</span></div>
+        </div>
+        <div class="col shell">$ agent
+&gt; refactor the demo module
+&#9679; Reading src/demo.txt
+&#9679; Running the sample tests
+&#10003; 12 passed</div>
+        <div class="col">
+          <div class="mini">@@mock.side@@</div>
+          <div class="row"><span class="st"></span><span>@@mock.sub1@@</span></div>
+          <div class="row"><span class="st"></span><span>@@mock.sub2@@</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="caption">@@mock.caption@@</p>
+  </div>
+
+  <section id="what">
+    <h2>@@what.title@@</h2><p class="lead2">@@what.d@@</p>
+  </section>
+
+  <section id="showcase">
+    <h2>@@fx.title@@</h2><p class="sub">@@fx.sub@@</p>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">@@fx1.pain@@</p><h3>@@fx1.feat@@</h3><p>@@fx1.d@@</p></div>
+      <div class="fx-media">
+        <figure class="shot big">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/window-waiting-light-800.webp" srcset="@@ROOT@@assets/features/@@FXDIR@@/window-waiting-light-800.webp 800w, @@ROOT@@assets/features/@@FXDIR@@/window-waiting-light-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="@@fx1.a1@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/window-waiting-dark-800.webp" srcset="@@ROOT@@assets/features/@@FXDIR@@/window-waiting-dark-800.webp 800w, @@ROOT@@assets/features/@@FXDIR@@/window-waiting-dark-1600.webp 1600w" sizes="(max-width:860px) 92vw, 560px" width="1600" height="977" alt="@@fx1.a1@@" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot small">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/menubar-panel-light.webp" width="680" height="484" alt="@@fx1.a2@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/menubar-panel-dark.webp" width="680" height="484" alt="@@fx1.a2@@" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">@@fx2.pain@@</p><h3>@@fx2.feat@@</h3><p>@@fx2.d@@</p></div>
+      <div class="fx-media">
+        <figure class="phone"><img src="@@ROOT@@assets/features/@@FXDIR@@/phone-approve.webp" width="640" height="1280" alt="@@fx2.a1@@" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">@@fx4.pain@@</p><h3>@@fx4.feat@@</h3><p>@@fx4.d@@</p><p class="fxnote">@@fx4.note@@</p></div>
+      <div class="fx-media">
+        <figure class="shot phone frame">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/phone-terminal-light.webp" width="540" height="1080" alt="@@fx4.a1@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/phone-terminal-dark.webp" width="540" height="1080" alt="@@fx4.a1@@" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <article class="fx reveal">
+      <div class="fx-text"><p class="pain">@@fx3.pain@@</p><h3>@@fx3.feat@@</h3><p>@@fx3.d@@</p></div>
+      <div class="fx-media trio">
+        <figure class="shot side">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/sidebar-hosts-agents-light.webp" width="480" height="1216" alt="@@fx3.a1@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/sidebar-hosts-agents-dark.webp" width="480" height="1216" alt="@@fx3.a1@@" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot ns">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/new-session-agents-light.webp" width="760" height="1060" alt="@@fx3.a2@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/new-session-agents-dark.webp" width="760" height="1060" alt="@@fx3.a2@@" loading="lazy" decoding="async">
+        </figure>
+        <figure class="shot acc">
+          <img class="lt" src="@@ROOT@@assets/features/@@FXDIR@@/accounts-antigravity-light.webp" width="860" height="562" alt="@@fx3.a3@@" loading="lazy" decoding="async">
+          <img class="dk" src="@@ROOT@@assets/features/@@FXDIR@@/accounts-antigravity-dark.webp" width="860" height="562" alt="@@fx3.a3@@" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+    <p class="caption">@@fx.demo@@</p>
+  </section>
+
+  <section id="features">
+    <h2>@@feat.title@@</h2><p class="sub">@@feat.sub@@</p>
+    <div class="grid">
+      <div class="card reveal"><h3>@@feat1.t@@</h3><p>@@feat1.d@@</p></div>
+      <div class="card reveal"><h3>@@feat2.t@@</h3><p>@@feat2.d@@</p></div>
+      <div class="card reveal"><h3>@@feat3.t@@</h3><p>@@feat3.d@@</p></div>
+      <div class="card reveal"><h3>@@feat4.t@@</h3><p>@@feat4.d@@</p></div>
+      <div class="card reveal"><h3>@@feat5.t@@</h3><p>@@feat5.d@@</p></div>
+      <div class="card reveal"><h3>@@feat6.t@@</h3><p>@@feat6.d@@</p></div>
+    </div>
+  </section>
+
+  <section id="download">
+    <h2>@@dl.title@@</h2><p class="sub">@@dl.sub@@</p>
+    <div class="dl">
+      <div class="card reveal"><h3>@@dl.mac.t@@</h3><p>@@dl.mac.d@@</p>
+        <div class="btns"><a class="btn primary" href="https://github.com/guodong1111/agent-deck-mac/releases/latest">@@dl.mac.btn@@</a></div></div>
+    </div>
+    <p class="sub" style="margin-top:14px">@@dl.host@@ @@dl.phone@@</p>
+  </section>
+
+  <section id="install">
+    <h2>@@inst.title@@</h2><p class="sub">@@inst.sub@@</p>
+    <ol class="steps">
+      <li class="reveal">@@inst1@@</li>
+      <li class="reveal">@@inst2@@</li>
+      <li class="reveal">@@inst3@@</li>
+    </ol>
+    <a class="btn" href="tutorial.html">@@inst.btn@@</a>
+  </section>
+
+  <section id="privacy">
+    <h2>@@priv.title@@</h2>
+    <p>@@priv.d1@@</p><p>@@priv.d2@@</p><p>@@priv.d3@@</p><p>@@priv.d4@@</p><p class="sub">@@priv.d5@@</p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">@@foot@@ · <a href="https://github.com/guodong1111/agent-deck-mac">GitHub</a> · MIT License</div></footer>
+<script src="@@ROOT@@assets/site.js"></script>
+</body>
+</html>
