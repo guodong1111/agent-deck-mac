@@ -2,11 +2,11 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-一个窗口管好你所有的 AI 编程助手。Agent Deck 让你看到所有电脑上的 Claude Code、Codex、Antigravity 会话，打开实时终端，菜单栏会告诉你有几个在等你。手机版推出后，也能在手机上回答权限请求。
+一个窗口管好你所有的 AI 编程助手。Agent Deck 让你看到所有电脑上的 Claude Code、Codex、Antigravity 会话，打开实时终端，菜单栏会告诉你有几个在等你。在手机上也能回答权限请求。
 
 - macOS 14 及以上，Apple Silicon 与 Intel 均可使用。
 - 界面语言：繁体中文、英文、简体中文、日文、韩文。
-- iPhone 版已在 [App Store](https://apps.apple.com/app/id6849991041) 上架，Android 版即将在 Google Play 推出。
+- iPhone 版在 [App Store](https://apps.apple.com/app/id6849991041)、Android 版在 [Google Play](https://play.google.com/store/apps/details?id=dev.agentdeck.app) 均已上架。
 
 ## 下载
 

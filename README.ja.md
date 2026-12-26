@@ -2,11 +2,11 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md)
 
-すべての AI コーディングエージェントを 1つのウィンドウで。Agent Deck は、すべてのコンピュータで動いている Claude Code、Codex、Antigravity のセッションを一覧表示し、ライブターミナルを開けるほか、返信待ちのセッション数をメニューバーで知らせます。スマートフォン版の公開後は、スマートフォンからも権限のリクエストに答えられます。
+すべての AI コーディングエージェントを 1つのウィンドウで。Agent Deck は、すべてのコンピュータで動いている Claude Code、Codex、Antigravity のセッションを一覧表示し、ライブターミナルを開けるほか、返信待ちのセッション数をメニューバーで知らせます。スマートフォンからも権限のリクエストに答えられます。
 
 - macOS 14以降、Apple Silicon と Intel の両方に対応。
 - 表示言語：繁体字中国語、英語、簡体字中国語、日本語、韓国語。
-- iPhone 版は [App Store](https://apps.apple.com/app/id6849991041) で配信中、Android 版は Google Play で近日公開予定です。
+- iPhone 版は [App Store](https://apps.apple.com/app/id6849991041) で、Android 版は [Google Play](https://play.google.com/store/apps/details?id=dev.agentdeck.app) で配信中です。
 
 ## ダウンロード
 

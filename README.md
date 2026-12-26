@@ -2,11 +2,11 @@
 
 **English** · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-One window for all your AI coding agents. Agent Deck shows every Claude Code, Codex and Antigravity session across your computers, lets you open the live terminal, and the menu bar tells you how many are waiting for you. Answer permission prompts from your phone once the phone app is out.
+One window for all your AI coding agents. Agent Deck shows every Claude Code, Codex and Antigravity session across your computers, lets you open the live terminal, and the menu bar tells you how many are waiting for you. You can answer permission prompts from your phone too.
 
 - macOS 14 or later, Apple Silicon and Intel.
 - Languages: Traditional Chinese, English, Simplified Chinese, Japanese, Korean.
-- The iPhone app is available on the [App Store](https://apps.apple.com/app/id6849991041); the Android app is coming soon to Google Play.
+- The iPhone app is on the [App Store](https://apps.apple.com/app/id6849991041) and the Android app is on [Google Play](https://play.google.com/store/apps/details?id=dev.agentdeck.app).
 
 ## Download
 

@@ -2,11 +2,11 @@
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어**
 
-모든 AI 코딩 에이전트를 하나의 창에서. Agent Deck은 모든 컴퓨터의 Claude Code, Codex, Antigravity 세션을 한눈에 보여 주고, 실시간 터미널을 열 수 있으며, 응답을 기다리는 세션이 몇 개인지 메뉴 막대에서 알려 줍니다. 휴대폰 앱이 출시되면 휴대폰에서도 권한 요청에 답할 수 있습니다.
+모든 AI 코딩 에이전트를 하나의 창에서. Agent Deck은 모든 컴퓨터의 Claude Code, Codex, Antigravity 세션을 한눈에 보여 주고, 실시간 터미널을 열 수 있으며, 응답을 기다리는 세션이 몇 개인지 메뉴 막대에서 알려 줍니다. 휴대폰에서도 권한 요청에 답할 수 있습니다.
 
 - macOS 14 이상, Apple Silicon과 Intel 모두 지원합니다.
 - 표시 언어: 중국어(번체), 영어, 중국어(간체), 일본어, 한국어.
-- iPhone 앱은 [App Store](https://apps.apple.com/app/id6849991041)에서 받을 수 있으며, Android 앱은 Google Play에 곧 출시됩니다.
+- iPhone 앱은 [App Store](https://apps.apple.com/app/id6849991041)에서, Android 앱은 [Google Play](https://play.google.com/store/apps/details?id=dev.agentdeck.app)에서 받을 수 있습니다.
 
 ## 다운로드
 
