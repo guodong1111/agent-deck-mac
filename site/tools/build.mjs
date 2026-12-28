@@ -22,7 +22,7 @@ const LANGS = [
   { code: "ko", dir: "ko/", tag: "ko", label: "한국어" },
 ];
 const PAGES = [{ file: "index.html", tpl: "tools/index.template.html", key: "index" }, { file: "tutorial.html", tpl: "tools/tutorial.template.html", key: "tutorial" }];
-const RAW = new Set(["hero.h1", "dl.phone"]); // trusted markup in the string table
+const RAW = new Set(["hero.h1"]); // trusted markup in the string table
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const url = (l, page) => BASE + l.dir + (page.file === "index.html" ? "" : page.file);
 const rel = (from, to, page) => (from.dir === "" ? "" : "../") + to.dir + page.file;

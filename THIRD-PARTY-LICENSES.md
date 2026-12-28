@@ -1,7 +1,7 @@
 # Third-party licenses
 
 Agent Deck itself is MIT-licensed (see `LICENSE`). It bundles or links the following.
-Scan basis: `Package.swift` (one dependency), `Vendor/`, `Resources/Fonts/`.
+This list covers the Mac app. The app source code is not in this repository yet, so the paths in the "Where" column refer to the source tree. The license texts are inside the app: `Contents/Resources/Licenses/` and `Contents/Resources/Fonts/`.
 
 | Component | Where | License | Notes |
 | --- | --- | --- | --- |
@@ -11,10 +11,10 @@ Scan basis: `Package.swift` (one dependency), `Vendor/`, `Resources/Fonts/`.
 
 Apple frameworks (SwiftUI, AppKit, CryptoKit, Network, Security) are system components and are not redistributed.
 
-Not included in this repository (and not covered by this file): the host program `deckd`, the cross-network connection component, and the mobile apps. Official release builds that bundle those carry their own notices.
+Not covered by this file: the host program `deckd`, the cross-network connection component, and the mobile apps. Official release builds from 1.3.2 on that bundle the first two carry their notices inside the app, generated from the packages actually compiled in: `Contents/Resources/Licenses/deckd-THIRD-PARTY.txt` (Go) and `Contents/Resources/Licenses/deckd-iroh-THIRD-PARTY.txt` (Rust).
 
 ---
 
 # 第三方授權（繁中）
 
-Agent Deck 本身為 MIT。內含：SwiftTerm（MIT，已修改的內嵌版）、JetBrains Mono 與 Noto Sans TC 字型（SIL OFL 1.1）。授權全文在上表所列檔案。主機程式 `deckd`、跨網路連線元件與手機 App 不在此 repo。
+Agent Deck 本身為 MIT。內含：SwiftTerm（MIT，已修改的內嵌版）、JetBrains Mono 與 Noto Sans TC 字型（SIL OFL 1.1）。App 原始碼還沒有放到這個 repo，上表的路徑是原始碼裡的位置；授權全文在 App 的 `Contents/Resources/Licenses/` 與 `Contents/Resources/Fonts/`。主機程式 `deckd`、跨網路連線元件與手機 App 不在本檔範圍；1.3.2 起的官方版內建前兩者時，聲明檔放在 App 的 `Contents/Resources/Licenses/`。

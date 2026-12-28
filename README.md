@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-One window for all your AI coding agents. Agent Deck shows every Claude Code, Codex and Antigravity session across your computers, lets you open the live terminal, and the menu bar tells you how many are waiting for you. You can answer permission prompts from your phone too.
+One window for all your AI coding agents. Agent Deck shows your Claude Code, Codex and Antigravity sessions across your computers, lets you open the live terminal, and the menu bar tells you how many are waiting for you. You can answer permission prompts from your phone too.
 
 - macOS 14 or later, Apple Silicon and Intel.
 - Languages: Traditional Chinese, English, Simplified Chinese, Japanese, Korean.
@@ -28,8 +28,12 @@ Step-by-step guide: <https://guodong1111.github.io/agent-deck-mac/tutorial.html>
 
 ## Privacy
 
-No analytics, no telemetry, and no server run by the developer handles your data. Across networks, when a direct connection is not possible, encrypted traffic goes through a relay; the content is end-to-end encrypted, so the relay cannot read it.
+No analytics, no telemetry, and no server run by the developer handles your data. By default, when a direct connection is not possible, encrypted traffic goes through n0's public relay (the official iroh relay). The content is end-to-end encrypted. The relay cannot read the content, but it can see the network addresses of both sides and how much data is sent. In the Advanced tab of the settings you can use your own relay, or choose "No relay": content then travels over direct connections only, although a relay may still be used to help the two devices find each other.
+
+When the phone app connects to your computer, it also prepares for connecting across networks by sending connection identifiers and the relay address to n0's address lookup service, sometimes even on the same network. No conversations, files or accounts are sent, but n0 can see the IP address the request comes from. For permissions, where data is stored, how to delete it and how to get in touch, see the [privacy section](https://guodong1111.github.io/agent-deck-mac/#privacy).
+
+Some features connect to other services, directly from your computer and not through the developer: (1) notification channels you set up yourself (ntfy, Telegram, Slack or your own web address; off by default), which receive only the host name, session name, agent name, event, counts and time, never the conversation; (2) if GitHub's gh tool is installed on the host, GitHub is asked for pull request and check status with your own sign-in; (3) external sites used by a web page you preview; (4) quota updates: while an app is connected, the host sends a very short request to the AI service with your account about once an hour, which uses a little of your quota; accounts that are signed out or unusable are checked again once a day. Items (1) to (3) start with Mac 1.3.2; item (4) is also in earlier versions.
 
 ## For developers
 
-The app source code will be published here with the next release. License: [`LICENSE`](LICENSE); third-party notices: [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+The app source code is not in this repository yet; it will be published here later. License: [`LICENSE`](LICENSE); third-party notices: [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).

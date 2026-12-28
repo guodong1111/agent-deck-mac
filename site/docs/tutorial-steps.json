@@ -62,11 +62,11 @@
       "ko": "처음 열 때 나타나는 macOS 확인 창"
      },
      "d": {
-      "zh-Hant": "官方 Mac 版已經過 Apple 公證，直接雙擊開啟即可；macOS 若詢問是否打開從網路下載的 App，按「打開」。想核對下載檔：在 Releases 頁面查看 SHA-256，在終端機執行 shasum -a 256 加上檔名，兩者相同再安裝。",
-      "en": "The official Mac build is notarized by Apple, so just double-click to open it; if macOS asks whether to open an app downloaded from the internet, click Open. To verify the download, find the SHA-256 on the Releases page, run shasum -a 256 followed by the file name in Terminal, and install only if the two match.",
-      "zh-Hans": "官方 Mac 版已通过 Apple 公证，直接双击打开即可；macOS 若询问是否打开从互联网下载的 App，点“打开”。如需校验下载文件：在 Releases 页面查看 SHA-256，在终端运行 shasum -a 256 加文件名，两者一致再安装。",
-      "ja": "公式の Mac 版は Apple の公証を受けているので、ダブルクリックするだけで開けます。インターネットからダウンロードしたアプリを開くかどうか macOS に確認されたら「開く」を押してください。ダウンロードしたファイルを検証するには、Releases ページの SHA-256 と、ターミナルで shasum -a 256 に続けてファイル名を指定して実行した結果を比べ、一致していることを確認してからインストールします。",
-      "ko": "공식 Mac 버전은 Apple 공증을 받았으므로 더블 클릭하면 바로 열립니다. 인터넷에서 다운로드한 앱을 열 것인지 macOS가 물으면 ‘열기’를 누릅니다. 다운로드한 파일을 검증하려면 Releases 페이지의 SHA-256과, 터미널에서 shasum -a 256 뒤에 파일 이름을 붙여 실행한 결과를 비교해 두 값이 같을 때만 설치합니다."
+      "zh-Hant": "官方 Mac 版已經過 Apple 公證，直接雙擊開啟即可；macOS 若詢問是否打開從網路下載的 App，按「打開」。想核對下載檔：版本說明附有 SHA-256 時，在終端機執行 shasum -a 256 加上檔名，兩者相同再安裝。",
+      "en": "The official Mac build is notarized by Apple, so just double-click to open it; if macOS asks whether to open an app downloaded from the internet, click Open. To verify the download, when the release notes list a SHA-256, run shasum -a 256 followed by the file name in Terminal, and install only if the two match.",
+      "zh-Hans": "官方 Mac 版已通过 Apple 公证，直接双击打开即可；macOS 若询问是否打开从互联网下载的 App，点“打开”。如需校验下载文件：版本说明附有 SHA-256 时，在终端运行 shasum -a 256 加文件名，两者一致再安装。",
+      "ja": "公式の Mac 版は Apple の公証を受けているので、ダブルクリックするだけで開けます。インターネットからダウンロードしたアプリを開くかどうか macOS に確認されたら「開く」を押してください。ダウンロードしたファイルを検証するには、リリースノートに SHA-256 が記載されていれば、その値と、ターミナルで shasum -a 256 に続けてファイル名を指定して実行した結果を比べ、一致していることを確認してからインストールします。",
+      "ko": "공식 Mac 버전은 Apple 공증을 받았으므로 더블 클릭하면 바로 열립니다. 인터넷에서 다운로드한 앱을 열 것인지 macOS가 물으면 ‘열기’를 누릅니다. 다운로드한 파일을 검증하려면 릴리스 노트에 SHA-256이 있으면 그 값과, 터미널에서 shasum -a 256 뒤에 파일 이름을 붙여 실행한 결과를 비교해 두 값이 같을 때만 설치합니다."
      }
     },
     {
@@ -122,12 +122,16 @@
       "ko": "휴대폰 앱 설치"
      },
      "d": {
-      "zh-Hant": "iPhone 從 App Store、Android 從 Google Play 安裝 Agent Deck。",
-      "en": "Install Agent Deck from the App Store (iPhone) or Google Play (Android).",
-      "zh-Hans": "iPhone 从 App Store、Android 从 Google Play 安装 Agent Deck。",
-      "ja": "iPhone は App Store、Android は Google Play から Agent Deck をインストールします。",
-      "ko": "iPhone은 App Store에서, Android는 Google Play에서 Agent Deck을 설치합니다."
-     }
+      "zh-Hant": "iPhone 從 App Store、Android 從 Google Play 安裝 Agent Deck。直接開商店頁：",
+      "en": "Install Agent Deck from the App Store (iPhone) or Google Play (Android). Store pages:",
+      "zh-Hans": "iPhone 从 App Store、Android 从 Google Play 安装 Agent Deck。直接打开商店页面：",
+      "ja": "iPhone は App Store、Android は Google Play から Agent Deck をインストールします。ストアのページ：",
+      "ko": "iPhone은 App Store에서, Android는 Google Play에서 Agent Deck을 설치합니다. 스토어 페이지:"
+     },
+     "links": [
+      { "name": "App Store", "url": "https://apps.apple.com/app/id6849991041" },
+      { "name": "Google Play", "url": "https://play.google.com/store/apps/details?id=dev.agentdeck.app" }
+     ]
     },
     {
      "t": {
@@ -170,11 +174,11 @@
       "ko": "같은 네트워크에서 쓰거나 네트워크 간 연결 켜기"
      },
      "d": {
-      "zh-Hant": "手機與 Mac 在同一個區域網路或 VPN 時直接連上。要在不同網路使用，到 Mac 的設定打開跨網路連線；之後換網路，手機會自己找到主機。",
-      "en": "On the same local network or VPN the phone connects directly. To use different networks, turn on cross-network connection in the Mac's settings; after that, the phone finds the host by itself when the network changes.",
-      "zh-Hans": "手机与 Mac 在同一局域网或 VPN 时会直接连上。要在不同网络下使用，到 Mac 的设置里开启跨网络连接；之后即使更换网络，手机也会自动找到主机。",
-      "ja": "スマートフォンと Mac が同じローカルネットワークまたは VPN 上にあれば、そのまま接続されます。別のネットワークから使うには、Mac の設定でネットワークをまたぐ接続をオンにします。以後はネットワークが変わっても、スマートフォンが自動的にホストを見つけます。",
-      "ko": "휴대폰과 Mac이 같은 로컬 네트워크나 VPN에 있으면 바로 연결됩니다. 다른 네트워크에서 사용하려면 Mac 설정에서 네트워크 간 연결을 켭니다. 그 뒤로는 네트워크가 바뀌어도 휴대폰이 자동으로 호스트를 찾습니다."
+      "zh-Hant": "手機與 Mac 在同一個區域網路或 VPN 時直接連上。要在不同網路使用，到 Mac 的設定，在「進階」分頁打開「跨網路連線」；之後換網路，手機會自己找到主機。",
+      "en": "On the same local network or VPN the phone connects directly. To use different networks, open the Mac app's settings and turn on \"Connecting across networks\" in the Advanced tab; after that, the phone finds the host by itself when the network changes.",
+      "zh-Hans": "手机与 Mac 在同一局域网或 VPN 时会直接连上。要在不同网络下使用，到 Mac 的设置，在“高级”分页开启“跨网络连接”；之后即使更换网络，手机也会自动找到主机。",
+      "ja": "スマートフォンと Mac が同じローカルネットワークまたは VPN 上にあれば、そのまま接続されます。別のネットワークから使うには、Mac の設定を開き、「詳細設定」タブで「ネットワークをまたぐ接続」をオンにします。以後はネットワークが変わっても、スマートフォンが自動的にホストを見つけます。",
+      "ko": "휴대폰과 Mac이 같은 로컬 네트워크나 VPN에 있으면 바로 연결됩니다. 다른 네트워크에서 사용하려면 Mac 앱 설정의 ‘고급’ 탭에서 ‘네트워크 간 연결’을 켭니다. 그 뒤로는 네트워크가 바뀌어도 휴대폰이 자동으로 호스트를 찾습니다."
      }
     }
    ]
@@ -230,11 +234,11 @@
       "ko": "두 호스트가 모두 사이드바에 표시됨"
      },
      "d": {
-      "zh-Hant": "配對後多台主機同時顯示在側邊欄，新建 session 時選開在哪一台。看到不認得的裝置配對進來，到「裝置與連線」按「撤銷」；也可以撤銷之前分享出去、還沒用掉的邀請連結。",
-      "en": "After pairing, several hosts appear in the sidebar, and you pick which one a new session opens on. If you see a device you don't recognize, click \"Revoke\" under \"Devices & connections\"; you can also revoke invite links you shared earlier that haven't been used.",
-      "zh-Hans": "配对后，多台主机会同时显示在侧边栏，新建会话时可以选择开在哪一台。如果发现有不认识的设备配对进来，到“设备与连接”里点“撤销”；之前分享出去、尚未使用的邀请链接也可以撤销。",
-      "ja": "ペアリングが済むと複数のホストがサイドバーに並び、新しいセッションをどのホストで開くかを選べます。見覚えのないデバイスがペアリングされていたら、「デバイスと接続」で「取り消し」を押してください。以前共有して、まだ使われていない招待リンクも取り消せます。",
-      "ko": "페어링하면 여러 호스트가 사이드바에 함께 표시되며, 새 세션을 어느 호스트에서 열지 선택할 수 있습니다. 모르는 기기가 페어링되어 있으면 ‘기기 및 연결’에서 ‘해제’를 누릅니다. 이전에 공유했지만 아직 사용되지 않은 초대 링크도 해제할 수 있습니다."
+      "zh-Hant": "配對後多台主機同時顯示在側邊欄，新增 session 時選開在哪一台。看到不認得的裝置配對進來，先點主機名稱，再到「裝置與連線」分頁按「撤銷」；也可以撤銷之前分享出去、還沒用掉的邀請連結。",
+      "en": "After pairing, several hosts appear in the sidebar, and you pick which one a new session opens on. If you see a device you don't recognize, click the host's name, open the \"Devices & connections\" tab and click \"Revoke\"; you can also revoke invite links you shared earlier that haven't been used.",
+      "zh-Hans": "配对后，多台主机会同时显示在侧边栏，新建会话时可以选择开在哪一台。如果发现有不认识的设备配对进来，先点主机名称，再到“设备与连接”分页点“撤销”；之前分享出去、尚未使用的邀请链接也可以撤销。",
+      "ja": "ペアリングが済むと複数のホストがサイドバーに並び、新しいセッションをどのホストで開くかを選べます。見覚えのないデバイスがペアリングされていたら、ホスト名をクリックし、「デバイスと接続」タブで「取り消し」を押してください。以前共有して、まだ使われていない招待リンクも取り消せます。",
+      "ko": "페어링하면 여러 호스트가 사이드바에 함께 표시되며, 새 세션을 어느 호스트에서 열지 선택할 수 있습니다. 모르는 기기가 페어링되어 있으면 호스트 이름을 클릭하고 ‘기기 및 연결’ 탭에서 ‘해제’를 누릅니다. 이전에 공유했지만 아직 사용되지 않은 초대 링크도 해제할 수 있습니다."
      }
     }
    ]
@@ -290,11 +294,11 @@
       "ko": "사용 한도를 다 썼을 때"
      },
      "d": {
-      "zh-Hant": "額度用完時，可以用「換帳號接續」換一個帳號接著用。",
-      "en": "When a quota runs out, use \"Switch account and continue\" to carry on with another account.",
-      "zh-Hans": "额度用完时，可以用“切换账号继续”换一个账号接着用。",
-      "ja": "利用上限に達したら、「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。",
-      "ko": "사용 한도를 다 쓰면 ‘계정 전환 후 계속’으로 다른 계정으로 바꿔 이어갈 수 있습니다."
+      "zh-Hant": "額度用完時，Claude Code 的 session 可以用「換帳號接續」換一個帳號接著用。",
+      "en": "When a quota runs out, Claude Code sessions can use \"Switch account and continue\" to carry on with another account.",
+      "zh-Hans": "额度用完时，Claude Code 的会话可以用“切换账号继续”换一个账号接着用。",
+      "ja": "利用上限に達したら、Claude Code のセッションは「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。",
+      "ko": "사용 한도를 다 쓰면 Claude Code 세션은 ‘계정 전환 후 계속’으로 다른 계정으로 바꿔 이어갈 수 있습니다."
      }
     }
    ]
@@ -350,11 +354,11 @@
       "ko": "알림이 오지 않음"
      },
      "d": {
-      "zh-Hant": "手機通知只在 App 開著時出現；離開 App 後不保持連線，也就不會通知。先在手機 App 的設定打開「通知」（預設關閉），並允許系統的通知權限。Mac：到「系統設定 › 通知」允許 Agent Deck。",
-      "en": "Phone notifications appear only while the app is open; it does not stay connected after you leave it, so nothing arrives then. Turn on \"Notifications\" in the phone app's settings (off by default) and allow notifications when the system asks. Mac: allow Agent Deck in System Settings › Notifications.",
-      "zh-Hans": "手机通知只在 App 开着时出现；离开 App 后不保持连接，也就不会有通知。请先在手机 App 的设置中打开“通知”（默认关闭），并授予系统通知权限。Mac：到“系统设置 › 通知”中允许 Agent Deck。",
-      "ja": "スマートフォンの通知は、アプリを開いている間だけ表示されます。アプリを離れると接続は維持されないため、通知も届きません。まずスマートフォンアプリの設定で「通知」をオンにし（既定ではオフ）、システムの通知を許可してください。Mac：「システム設定 › 通知」で Agent Deck を許可します。",
-      "ko": "휴대폰 알림은 앱이 열려 있는 동안에만 표시됩니다. 앱을 벗어나면 연결을 유지하지 않으므로 알림도 오지 않습니다. 먼저 휴대폰 앱의 설정에서 ‘알림’을 켜고(기본값은 꺼짐) 시스템 알림 권한을 허용합니다. Mac: ‘시스템 설정 › 알림’에서 Agent Deck을 허용합니다."
+      "zh-Hant": "手機通知只在 App 開著或剛切走時出現；離開 App 後很快就中斷連線，之後不會再通知。先在手機 App 的設定打開「通知」（預設關閉），並允許系統的通知權限。Mac：到「系統設定 › 通知」允許 Agent Deck。",
+      "en": "Phone notifications appear only while the app is open or just after you switch away; the connection closes shortly after you leave it, and nothing arrives after that. Turn on \"Notifications\" in the phone app's settings (off by default) and allow notifications when the system asks. Mac: allow Agent Deck in System Settings › Notifications.",
+      "zh-Hans": "手机通知只在 App 开着或刚切走时出现；离开 App 后很快就断开连接，之后不会再有通知。请先在手机 App 的设置中打开“通知”（默认关闭），并授予系统通知权限。Mac：到“系统设置 › 通知”中允许 Agent Deck。",
+      "ja": "スマートフォンの通知は、アプリを開いている間と切り替えた直後にだけ表示されます。アプリを離れると接続はまもなく切れ、その後は通知も届きません。まずスマートフォンアプリの設定で「通知」をオンにし（既定ではオフ）、システムの通知を許可してください。Mac：「システム設定 › 通知」で Agent Deck を許可します。",
+      "ko": "휴대폰 알림은 앱이 열려 있는 동안과 다른 화면으로 전환한 직후에만 표시됩니다. 앱을 벗어나면 곧 연결이 끊기고 그 뒤에는 알림이 오지 않습니다. 먼저 휴대폰 앱의 설정에서 ‘알림’을 켜고(기본값은 꺼짐) 시스템 알림 권한을 허용합니다. Mac: ‘시스템 설정 › 알림’에서 Agent Deck을 허용합니다."
      }
     },
     {
@@ -366,11 +370,11 @@
       "ko": "‘응답 대기’ 질문에 답하는 방법"
      },
      "d": {
-      "zh-Hant": "助手要權限或要你選擇時，該 session 會用琥珀色標成等你回話。打開它，在對話裡的詢問卡片直接點選項即可；也可以回到終端機，用手機鍵盤上方的快捷鍵（1／2／3）回答權限選項。",
-      "en": "When an agent needs permission or a choice, that session is marked in amber as waiting for you. Open it and tap an option on the question card in the conversation; or go to the terminal and use the shortcut row above the phone keyboard (1 / 2 / 3) for permission choices.",
-      "zh-Hans": "助手需要权限或需要你做选择时，该会话会用琥珀色标为等你回复。打开它，在对话里的询问卡片上直接点选项即可；也可以回到终端，用手机键盘上方的快捷键（1／2／3）回答权限选项。",
-      "ja": "エージェントが権限や選択を求めると、そのセッションが琥珀色の「返信待ち」として表示されます。セッションを開き、会話内の質問カードで選択肢をタップしてください。ターミナルに戻って、スマートフォンのキーボードの上にあるショートカットキー（1／2／3）で権限の選択肢に答えることもできます。",
-      "ko": "에이전트가 권한이나 선택을 요청하면 해당 세션이 호박색 ‘응답 대기’로 표시됩니다. 세션을 열어 대화의 질문 카드에서 선택지를 누릅니다. 터미널로 돌아가 휴대폰 키보드 위의 단축키(1/2/3)로 권한 선택지에 답할 수도 있습니다."
+      "zh-Hant": "助手要權限或要你選擇時，該 session 會用琥珀色標成等你回話。Claude Code 的詢問，打開 session 後在對話裡的詢問卡片直接點選項即可；也可以回到終端機，用手機鍵盤上方的快捷鍵（1／2／3）回答權限選項。Codex 和 Antigravity 的權限詢問要到終端機回答。",
+      "en": "When an agent needs permission or a choice, that session is marked in amber as waiting for you. For Claude Code, open it and tap an option on the question card in the conversation; or go to the terminal and use the shortcut row above the phone keyboard (1 / 2 / 3) for permission choices. Answer Codex and Antigravity permission prompts in the terminal.",
+      "zh-Hans": "助手需要权限或需要你做选择时，该会话会用琥珀色标为等你回复。Claude Code 的请求，打开会话后在对话里的询问卡片上直接点选项即可；也可以回到终端，用手机键盘上方的快捷键（1／2／3）回答权限选项。Codex 和 Antigravity 的权限请求要到终端里回答。",
+      "ja": "エージェントが権限や選択を求めると、そのセッションが琥珀色の「返信待ち」として表示されます。Claude Code の場合は、セッションを開き、会話内の質問カードで選択肢をタップしてください。ターミナルに戻って、スマートフォンのキーボードの上にあるショートカットキー（1／2／3）で権限の選択肢に答えることもできます。Codex と Antigravity の権限リクエストはターミナルで回答してください。",
+      "ko": "에이전트가 권한이나 선택을 요청하면 해당 세션이 호박색 ‘응답 대기’로 표시됩니다. Claude Code는 세션을 열어 대화의 질문 카드에서 선택지를 누릅니다. 터미널로 돌아가 휴대폰 키보드 위의 단축키(1/2/3)로 권한 선택지에 답할 수도 있습니다. Codex와 Antigravity의 권한 요청은 터미널에서 답합니다."
      }
     },
     {
@@ -382,11 +386,11 @@
       "ko": "Agent Deck이 내 데이터를 개발자에게 보내나요?"
      },
      "d": {
-      "zh-Hant": "沒有遙測、錯誤回報、廣告 ID 或分析，也沒有更新檢查（手機 App 由商店更新；Mac 版請到下載頁取得新版）。對話與終端機內容不經過開發者的伺服器。跨網路連線在直連打不通時，預設會經過 n0（iroh 官方）的公共中繼，內容端對端加密、中繼看不到；你可以在設定改成自備中繼，或選「不經中繼」只走直連。你自己的 Claude、Codex、Antigravity 帳號只由你的主機與各家廠商連線，不經過開發者。",
-      "en": "There is no telemetry, error reporting, advertising ID or analytics, and no update check (the phone app is updated through its store; for the Mac app get the new version from the download page). Conversations and terminal content do not pass through any server run by the developer. When a direct connection is not possible, traffic goes by default through n0's public relay (the official iroh relay); it is end-to-end encrypted, so the relay cannot read it. In settings you can use your own relay or choose \"No relay\" for direct connections only. Your own Claude, Codex and Antigravity accounts are used only between your host and each vendor, not through the developer.",
-      "zh-Hans": "没有遥测、错误上报、广告 ID 或分析，也没有更新检查（手机 App 通过应用商店更新；Mac 版请到下载页获取新版）。对话与终端内容不经过开发者的服务器。跨网络连接时如果直连不通，默认会经过 n0（iroh 官方）的公共中继，内容端到端加密，中继无法查看；你可以在设置中改用自备中继，或选择“不经中继”只走直连。你自己的 Claude、Codex、Antigravity 账号只在你的主机与各家厂商之间使用，不经过开发者。",
-      "ja": "テレメトリ、エラー報告、広告 ID、アクセス解析のいずれもなく、更新確認も行いません（スマートフォンアプリはストア経由で更新され、Mac 版はダウンロードページから新しいバージョンを入手します）。会話とターミナルの内容が開発者のサーバーを経由することはありません。直接つながらない場合は、既定で n0（iroh 公式）の公開リレーを経由しますが、内容はエンドツーエンドで暗号化されているため、リレー側からは読み取れません。設定でカスタムリレーに切り替えるか、「リレーを使わない」を選んで直接接続のみにすることもできます。あなたの Claude、Codex、Antigravity のアカウントは、ホストと各提供元との間でのみ使われ、開発者を経由しません。",
-      "ko": "원격 측정, 오류 보고, 광고 ID, 분석 기능이 없으며 업데이트 확인도 하지 않습니다(휴대폰 앱은 스토어를 통해 업데이트되고, Mac 앱은 다운로드 페이지에서 새 버전을 받습니다). 대화와 터미널 내용은 개발자의 서버를 거치지 않습니다. 직접 연결이 되지 않으면 기본적으로 n0(iroh 공식)의 공용 릴레이를 거치며, 내용은 종단 간 암호화되어 릴레이에서는 볼 수 없습니다. 설정에서 사용자 지정 릴레이로 바꾸거나 ‘릴레이 사용 안 함’을 선택해 직접 연결만 사용할 수도 있습니다. 사용자의 Claude, Codex, Antigravity 계정은 호스트와 각 제공업체 사이에서만 사용되며 개발자를 거치지 않습니다."
+      "zh-Hant": "沒有遙測、錯誤回報、廣告 ID 或分析，也沒有更新檢查（手機 App 由商店更新；Mac 版請到下載頁取得新版）。對話與終端機內容不經過開發者的伺服器。跨網路連線時，直連打不通的話，加密後的流量預設會經過 n0（iroh 官方）的公共中繼，內容為端對端加密。中繼看不到內容，但看得到連線雙方的網路位址與流量大小。在設定的「進階」分頁可以改用自備中繼，或選「不經中繼」：對話內容就只走直連，建立連線時仍可能透過中繼找到對方。手機 App 還會用到 n0 的位址查詢服務，送出的內容見下載頁的「隱私」。你自己的 Claude、Codex、Antigravity 帳號只由你的主機與各家廠商連線，不經過開發者。有些功能會連到其他服務，由你的電腦直接連線，不經過開發者：(1) 你自己設定的通知管道（ntfy、Telegram、Slack 或指定網址，預設關閉），送出的只有主機名稱、session 名稱、助手名稱、事件、數量與時間，不含對話內容；(2) 主機上裝了 GitHub 的 gh 工具時，用你自己的登入向 GitHub 查 PR 與檢查狀態；(3) 你預覽的網頁所引用的外部網站；(4) 更新額度：App 連著主機時，主機大約每小時用你的帳號向 AI 服務送一則很短的請求，會用掉一點額度；登入失效或不能用的帳號，每天會重新確認一次。第 (1) 到 (3) 項從 Mac 1.3.2 開始提供，第 (4) 項較早的版本就有。",
+      "en": "There is no telemetry, error reporting, advertising ID or analytics, and no update check (the phone app is updated through its store; for the Mac app get the new version from the download page). Conversations and terminal content do not pass through any server run by the developer. By default, when a direct connection is not possible, encrypted traffic goes through n0's public relay (the official iroh relay). The content is end-to-end encrypted. The relay cannot read the content, but it can see the network addresses of both sides and how much data is sent. In the Advanced tab of the settings you can use your own relay, or choose \"No relay\": content then travels over direct connections only, although a relay may still be used to help the two devices find each other. The phone app also uses n0's address lookup service; see Privacy on the download page for what is sent. Your own Claude, Codex and Antigravity accounts are used only between your host and each vendor, not through the developer. Some features connect to other services, directly from your computer and not through the developer: (1) notification channels you set up yourself (ntfy, Telegram, Slack or your own web address; off by default), which receive only the host name, session name, agent name, event, counts and time, never the conversation; (2) if GitHub's gh tool is installed on the host, GitHub is asked for pull request and check status with your own sign-in; (3) external sites used by a web page you preview; (4) quota updates: while an app is connected, the host sends a very short request to the AI service with your account about once an hour, which uses a little of your quota; accounts that are signed out or unusable are checked again once a day. Items (1) to (3) start with Mac 1.3.2; item (4) is also in earlier versions.",
+      "zh-Hans": "没有遥测、错误上报、广告 ID 或分析，也没有更新检查（手机 App 通过应用商店更新；Mac 版请到下载页获取新版）。对话与终端内容不经过开发者的服务器。跨网络连接时，如果直连不通，加密后的流量默认会经过 n0（iroh 官方）的公共中继，内容为端到端加密。中继看不到内容，但能看到连接双方的网络地址和流量大小。在设置的“高级”分页可以改用自备中继，或选择“不经中继”：对话内容就只走直连，建立连接时仍可能通过中继找到对方。手机 App 还会用到 n0 的地址查询服务，发出的内容见下载页的“隐私”。你自己的 Claude、Codex、Antigravity 账号只在你的主机与各家厂商之间使用，不经过开发者。有些功能会连接其他服务，由你的电脑直接连接，不经过开发者：(1) 你自己设置的通知渠道（ntfy、Telegram、Slack 或指定网址，默认关闭），发出的只有主机名称、会话名称、助手名称、事件、数量和时间，不含对话内容；(2) 主机上装了 GitHub 的 gh 工具时，用你自己的登录向 GitHub 查询 PR 与检查状态；(3) 你预览的网页所引用的外部网站；(4) 更新额度：App 连接主机期间，主机大约每小时用你的账号向 AI 服务发一条很短的请求，会用掉一点额度；登录失效或不能用的账号，每天会重新确认一次。第 (1) 到 (3) 项从 Mac 1.3.2 开始提供，第 (4) 项更早的版本就有。",
+      "ja": "テレメトリ、エラー報告、広告 ID、アクセス解析のいずれもなく、更新確認も行いません（スマートフォンアプリはストア経由で更新され、Mac 版はダウンロードページから新しいバージョンを入手します）。会話とターミナルの内容が開発者のサーバーを経由することはありません。ネットワークをまたぐ接続で直接つながらない場合、既定では暗号化された通信が n0（iroh 公式）の公開リレーを経由します。内容はエンドツーエンドで暗号化されています。リレーは内容を読み取れませんが、双方のネットワークアドレスと通信量は分かります。設定の「詳細設定」タブでカスタムリレーに切り替えるか、「リレーを使わない」を選べます。「リレーを使わない」にすると内容は直接接続だけで送られますが、互いを見つけるためにリレーが使われることはあります。スマートフォンアプリは n0 のアドレス検索サービスも利用します。送信される内容は、ダウンロードページの「プライバシー」をご覧ください。あなたの Claude、Codex、Antigravity のアカウントは、ホストと各提供元との間でのみ使われ、開発者を経由しません。一部の機能はほかのサービスに接続します。接続はコンピュータから直接行われ、開発者を経由しません。(1) 自分で設定した通知先（ntfy、Telegram、Slack、指定した URL。既定ではオフ）。送られるのはホスト名、セッション名、エージェント名、イベント、件数、時刻だけで、会話の内容は含まれません。(2) ホストに GitHub の gh ツールが入っている場合、あなた自身のログインで GitHub に PR とチェックの状況を問い合わせます。(3) プレビューした Web ページが参照する外部サイト。(4) 利用枠の更新：アプリが接続している間、ホストが約1時間ごとにあなたのアカウントで AI サービスにごく短いリクエストを送り、利用枠を少し消費します。ログインが切れたアカウントや使えないアカウントは、1日1回確認し直します。(1)〜(3) は Mac 1.3.2 からの機能で、(4) はそれより前のバージョンにもあります。",
+      "ko": "원격 측정, 오류 보고, 광고 ID, 분석 기능이 없으며 업데이트 확인도 하지 않습니다(휴대폰 앱은 스토어를 통해 업데이트되고, Mac 앱은 다운로드 페이지에서 새 버전을 받습니다). 대화와 터미널 내용은 개발자의 서버를 거치지 않습니다. 네트워크 간 연결에서 직접 연결이 되지 않으면, 기본적으로 암호화된 트래픽이 n0(iroh 공식)의 공용 릴레이를 거칩니다. 내용은 종단 간 암호화됩니다. 릴레이는 내용을 볼 수 없지만 양쪽의 네트워크 주소와 데이터 양은 알 수 있습니다. 설정의 ‘고급’ 탭에서 사용자 지정 릴레이로 바꾸거나 ‘릴레이 사용 안 함’을 선택할 수 있습니다. ‘릴레이 사용 안 함’을 선택하면 내용은 직접 연결로만 전송되지만, 두 기기가 서로를 찾는 데는 릴레이가 쓰일 수 있습니다. 휴대폰 앱은 n0의 주소 조회 서비스도 사용합니다. 보내는 내용은 다운로드 페이지의 ‘개인정보 보호’를 참고하세요. 사용자의 Claude, Codex, Antigravity 계정은 호스트와 각 제공업체 사이에서만 사용되며 개발자를 거치지 않습니다. 일부 기능은 다른 서비스에 연결합니다. 컴퓨터에서 직접 연결하며 개발자를 거치지 않습니다. (1) 직접 설정한 알림 채널(ntfy, Telegram, Slack 또는 지정한 주소, 기본값은 꺼짐)에는 호스트 이름, 세션 이름, 에이전트 이름, 이벤트, 개수, 시각만 보내며 대화 내용은 포함하지 않습니다. (2) 호스트에 GitHub의 gh 도구가 설치되어 있으면 사용자의 로그인으로 GitHub에 PR과 검사 상태를 조회합니다. (3) 미리 보는 웹 페이지가 참조하는 외부 사이트. (4) 사용 한도 갱신: 앱이 연결되어 있는 동안 호스트가 약 1시간마다 사용자의 계정으로 AI 서비스에 아주 짧은 요청을 보내며, 한도를 조금 사용합니다. 로그인이 만료되었거나 사용할 수 없는 계정은 하루에 한 번 다시 확인합니다. (1)~(3)은 Mac 1.3.2부터 제공되며, (4)는 이전 버전에도 있습니다."
      }
     },
     {
@@ -398,11 +402,11 @@
       "ko": "휴대폰 알림은 어떻게 동작하나요?"
      },
      "d": {
-      "zh-Hant": "手機通知由 App 在開著時於手機上本機顯示，預設關閉；在手機 App 的設定打開「通知」才會有。離開 App 後不保持連線，也就不會通知。App 不收集任何資料，也沒有任何由開發者營運的伺服器經手你的資料。",
-      "en": "Phone notifications are shown locally by the app while it is open, and they are off by default; turn on \"Notifications\" in the phone app's settings to get them. The app does not stay connected after you leave it, so no notifications arrive then. The app collects no data, and no server operated by the developer handles your data.",
-      "zh-Hans": "手机通知由 App 在开着时在手机本地显示，默认关闭；在手机 App 的设置中打开“通知”后才会有。离开 App 后不保持连接，也就不会有通知。App 不收集任何数据，也没有任何由开发者运营的服务器经手你的数据。",
-      "ja": "スマートフォンの通知は、アプリを開いている間だけ端末上でローカルに表示されます。既定ではオフで、スマートフォンアプリの設定で「通知」をオンにすると届くようになります。アプリを離れると接続は維持されないため、その間は通知されません。アプリはデータを一切収集せず、開発者が運営するサーバーがあなたのデータを扱うこともありません。",
-      "ko": "휴대폰 알림은 앱이 열려 있는 동안에만 휴대폰에서 로컬로 표시되며 기본적으로 꺼져 있습니다. 휴대폰 앱의 설정에서 ‘알림’을 켜야 받을 수 있습니다. 앱을 벗어나면 연결을 유지하지 않으므로 그동안에는 알림이 오지 않습니다. 앱은 어떤 데이터도 수집하지 않으며, 개발자가 운영하는 서버가 사용자의 데이터를 처리하는 일도 없습니다."
+      "zh-Hant": "手機通知由 App 在開著或剛切走時於手機上本機顯示，預設關閉；在手機 App 的設定打開「通知」才會有。離開 App 後很快就中斷連線（iPhone、iPad 開著通知時約半分鐘內），之後不會再通知。開發者不收集你的任何資料，也沒有任何由開發者營運的伺服器經手你的資料。",
+      "en": "Phone notifications are shown locally by the app while it is open or just after you switch away, and they are off by default; turn on \"Notifications\" in the phone app's settings to get them. The connection closes shortly after you leave the app (within about half a minute on iPhone and iPad with notifications on), and no notifications arrive after that. The developer collects none of your data, and no server operated by the developer handles your data.",
+      "zh-Hans": "手机通知由 App 在开着或刚切走时在手机本地显示，默认关闭；在手机 App 的设置中打开“通知”后才会有。离开 App 后很快就断开连接（iPhone、iPad 开着通知时约半分钟内），之后不会再有通知。开发者不收集你的任何数据，也没有任何由开发者运营的服务器经手你的数据。",
+      "ja": "スマートフォンの通知は、アプリを開いている間と切り替えた直後に、端末上でローカルに表示されます。既定ではオフで、スマートフォンアプリの設定で「通知」をオンにすると届くようになります。アプリを離れると接続はまもなく切れ（iPhone と iPad で通知がオンの場合は約30秒以内）、その後は通知されません。開発者はあなたのデータを一切収集せず、開発者が運営するサーバーがあなたのデータを扱うこともありません。",
+      "ko": "휴대폰 알림은 앱이 열려 있는 동안과 다른 화면으로 전환한 직후에 휴대폰에서 로컬로 표시되며 기본적으로 꺼져 있습니다. 휴대폰 앱의 설정에서 ‘알림’을 켜야 받을 수 있습니다. 앱을 벗어나면 곧 연결을 끊으며(iPhone과 iPad에서 알림을 켠 경우 약 30초 이내) 그 뒤에는 알림이 오지 않습니다. 개발자는 사용자의 데이터를 전혀 수집하지 않으며, 개발자가 운영하는 서버가 사용자의 데이터를 처리하는 일도 없습니다."
      }
     }
    ]
