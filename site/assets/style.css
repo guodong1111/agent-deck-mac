@@ -64,6 +64,7 @@ header.top .ctl{margin-left:auto}
 nav.links{flex-wrap:wrap}
 .langs a+a::before{content:"·";margin-right:8px;color:var(--ink2);font-weight:400}
 html[lang=ko] body{word-break:keep-all;overflow-wrap:break-word}
+#privacy li{overflow-wrap:anywhere}
 .toc a{max-width:100%}
 .lead2{font-size:17px;color:var(--ink2);max-width:46em;margin:0}footer a{color:var(--ink2)}
 /* feature showcase */
