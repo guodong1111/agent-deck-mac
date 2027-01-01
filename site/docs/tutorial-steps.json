@@ -294,11 +294,11 @@
       "ko": "사용 한도를 다 썼을 때"
      },
      "d": {
-      "zh-Hant": "額度用完時，Claude Code 的 session 可以用「換帳號接續」換一個帳號接著用。",
-      "en": "When a quota runs out, Claude Code sessions can use \"Switch account and continue\" to carry on with another account.",
-      "zh-Hans": "额度用完时，Claude Code 的会话可以用“切换账号继续”换一个账号接着用。",
-      "ja": "利用上限に達したら、Claude Code のセッションは「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。",
-      "ko": "사용 한도를 다 쓰면 Claude Code 세션은 ‘계정 전환 후 계속’으로 다른 계정으로 바꿔 이어갈 수 있습니다."
+      "zh-Hant": "額度用完時，Claude Code 的 session 可以在 Mac App 裡按「換帳號接續」，換一個帳號接著用。",
+      "en": "When a quota runs out, Claude Code sessions can use \"Switch account and resume\" in the Mac app to carry on with another account.",
+      "zh-Hans": "额度用完时，Claude Code 的会话可以在 Mac App 里点“切换账号接续”，换一个账号接着用。",
+      "ja": "利用上限に達したら、Claude Code のセッションは、Mac の「アカウントを切り替えて続行」で別のアカウントに切り替えて続けられます。",
+      "ko": "사용 한도를 다 쓰면 Claude Code 세션은 Mac에서 ‘계정 전환 후 계속’으로 다른 계정으로 바꿔 이어갈 수 있습니다."
      }
     }
    ]
