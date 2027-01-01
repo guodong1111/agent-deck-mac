@@ -22,7 +22,7 @@ Get the latest notarized build from the download page: <https://guodong1111.gith
 
 - **New session:** press the "+" next to a computer in the sidebar and pick a folder and an agent.
 - **Connect another device:** in **Invite a device** create an invite link (or show the QR code), then press **Allow** on the Mac when the confirmation codes match.
-- **Another computer:** open Agent Deck there, choose "Connect to another host", paste the invite link or pick one of the "Nearby hosts", and allow it on the host.
+- **Another computer:** open Agent Deck there, choose "Connect to another host", paste the invite link, and allow it on the host.
 
 Step-by-step guide: <https://guodong1111.github.io/agent-deck-mac/tutorial.html>
 
@@ -32,7 +32,7 @@ No analytics, no telemetry, and no server run by the developer handles your data
 
 On a Mac used as a host, the host program by default keeps a connection open to n0's public relay for as long as it is running, so that devices on other networks can find the Mac. This is the case even when no phone is connected, when direct connections work, or when you choose "No relay". n0 can therefore see this Mac's IP address and its connection identifier. If you set this Mac to use your own relay, it connects to yours instead. The phone app, and the Mac app when it connects to other hosts, also connect to a relay while preparing or using a connection across networks, even with "No relay"; once connected, the Mac app stays connected until you quit it.
 
-When the phone app connects to your computer, it also prepares for connecting across networks by sending connection identifiers and the relay address to n0's address lookup service, sometimes even on the same network. No conversations, files or accounts are sent, but n0 can see the IP address the request comes from. For permissions, where data is stored, how to delete it and how to get in touch, see the [privacy section](https://guodong1111.github.io/agent-deck-mac/#privacy).
+When phone app 1.1.0 or earlier connects to your computer, it also prepares for connecting across networks by sending connection identifiers and the relay address to n0's address lookup service, sometimes even on the same network. No conversations, files or accounts are sent, but n0 can see the IP address the request comes from. From 1.1.1, the phone app no longer uses this service. For permissions, where data is stored, how to delete it and how to get in touch, see the [privacy section](https://guodong1111.github.io/agent-deck-mac/#privacy).
 
 Some features connect to other services, directly from your computer or phone and not through the developer: (1) notification channels you set up yourself (ntfy, Telegram, Slack or your own web address; off by default), which receive only the host name, session name, agent name, event, counts and time, never the conversation; (2) if GitHub's gh tool is installed on the host, GitHub is asked for pull request and check status with your own sign-in; (3) external sites used by a web page you preview; (4) quota updates: while an app is connected, the host sends a very short request to the AI service with your account about once an hour, which uses a little of your quota; accounts that are signed out or unusable are checked again once a day. Items (1) to (3) start with Mac 1.3.2 and phone app 1.1.0; item (4) is also in earlier versions.
 
